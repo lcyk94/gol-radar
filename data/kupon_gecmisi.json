@@ -13979,5 +13979,543 @@
    }
   ],
   "mil_saved_on": "2026-11-29"
+ },
+ "2026-11-30": {
+  "list": [
+   {
+    "odds": 4.34,
+    "p": 0.2125,
+    "legs": [
+     {
+      "time": "",
+      "home": "Cruz Azul",
+      "away": "Club Leon",
+      "league": "Meksika Liga MX",
+      "sel": "MS1 & 1,5 Üst",
+      "o": 1.89,
+      "p": 0.555,
+      "nid": 3422105,
+      "mk": "Maç Sonucu & 1,5 Alt/Üst",
+      "mtid": 342,
+      "line": 1.5,
+      "idx": 3,
+      "fam": "MS&AÜ",
+      "base": 0.348,
+      "edge": 0.206,
+      "why": [
+       "Model beklentisi: Cruz Azul 2.19, Club Leon 0.99 gol. Bu seçenek %55 olasılıkla gerçekleşiyor; ligin sıradan bir maçında benzer seçenek %35.",
+       "Form: Cruz Azul son 5 maçta 4G 0B 1M (12-5 gol); Club Leon son 5 maçta 1G 2B 2M (5-9 gol).",
+       "Gol temposu (son 10+ maç): Cruz Azul maçlarında ortalama 3.8, Club Leon maçlarında 3.1 gol; 2.5 üst oranı %80 / %50, iki takım da gol atma oranı %60 / %80.",
+       "Son ikili maçlar: Club Leon 0-4 Cruz Azul, Cruz Azul 2-1 Club Leon, Club Leon 2-1 Cruz Azul."
+      ]
+     },
+     {
+      "time": "",
+      "home": "Univ. Craiova",
+      "away": "Din. Bucuresti",
+      "league": "Romanya Liga 1",
+      "sel": "MS 1",
+      "o": 1.48,
+      "p": 0.598,
+      "nid": 3331880,
+      "mk": "Maç Sonucu",
+      "mtid": 1,
+      "line": 0.0,
+      "idx": 0,
+      "fam": "MS",
+      "base": 0.429,
+      "edge": 0.169,
+      "why": [
+       "Model beklentisi: Univ. Craiova 1.74, Din. Bucuresti 0.77 gol. Bu seçenek %60 olasılıkla gerçekleşiyor; ligin sıradan bir maçında benzer seçenek %43.",
+       "Form: Univ. Craiova son 5 maçta 4G 1B 0M (15-3 gol); Din. Bucuresti son 5 maçta 2G 2B 1M (7-6 gol).",
+       "Hücum/savunma (son 10+ maç): Univ. Craiova 2.7 atıyor, 0.4 yiyor; Din. Bucuresti 1.4 atıyor, 0.9 yiyor.",
+       "Son ikili maçlar: Din. Bucuresti 1-1 Univ. Craiova, Univ. Craiova 2-2 Din. Bucuresti, Univ. Craiova 2-1 Din. Bucuresti."
+      ]
+     },
+     {
+      "time": "18:30",
+      "home": "Arsenal",
+      "away": "Sochi",
+      "league": "Rusya Ulusal Ligi",
+      "sel": "2,5 Üst",
+      "o": 1.55,
+      "p": 0.641,
+      "nid": 3330807,
+      "mk": "Alt/Üst 2,5",
+      "mtid": 12,
+      "line": 2.5,
+      "idx": 1,
+      "fam": "AÜ",
+      "base": 0.501,
+      "edge": 0.14,
+      "why": [
+       "Model beklentisi: Arsenal 2.12, Sochi 1.19 gol. Bu seçenek %64 olasılıkla gerçekleşiyor; ligin sıradan bir maçında benzer seçenek %50.",
+       "Form: Arsenal son 5 maçta 4G 1B 0M (7-2 gol); Sochi son 5 maçta 2G 1B 2M (7-7 gol).",
+       "Gol temposu (son 10+ maç): Arsenal maçlarında ortalama 2.1, Sochi maçlarında 2.4 gol; 2.5 üst oranı %40 / %50, iki takım da gol atma oranı %30 / %50.",
+       "Avrupa kupası: takımlar farklı liglerde olduğu için olasılığın yarısı modelden, yarısı Nesine'nin kendi olasılığından geliyor; bu maçta karar oranlardan tam bağımsız değil."
+      ]
+     }
+    ]
+   },
+   {
+    "odds": 4.0,
+    "p": 0.2234,
+    "legs": [
+     {
+      "time": "",
+      "home": "Boca Juniors",
+      "away": "Gimnasia L.P.",
+      "league": "Arjantin Primera",
+      "sel": "MS 1",
+      "o": 1.2,
+      "p": 0.574,
+      "nid": 3429386,
+      "mk": "Maç Sonucu",
+      "mtid": 1,
+      "line": 0.0,
+      "idx": 0,
+      "fam": "MS",
+      "base": 0.423,
+      "edge": 0.151,
+      "why": [
+       "Model beklentisi: Boca Juniors 1.61, Gimnasia L.P. 0.74 gol. Bu seçenek %57 olasılıkla gerçekleşiyor; ligin sıradan bir maçında benzer seçenek %42.",
+       "Form: Boca Juniors son 5 maçta 5G 0B 0M (7-1 gol); Gimnasia L.P. son 5 maçta 4G 1B 0M (10-5 gol).",
+       "Hücum/savunma (son 10+ maç): Boca Juniors 1.9 atıyor, 0.6 yiyor; Gimnasia L.P. 1.7 atıyor, 1.1 yiyor.",
+       "Son ikili maçlar: Boca Juniors 1-0 Gimnasia L.P., Gimnasia L.P. 1-3 Boca Juniors, Gimnasia L.P. 1-2 Boca Juniors."
+      ]
+     },
+     {
+      "time": "",
+      "home": "Oviedo",
+      "away": "Celta",
+      "league": "İspanya La Liga",
+      "sel": "ÇŞ X-2",
+      "o": 2.21,
+      "p": 0.684,
+      "nid": 3336452,
+      "mk": "Çifte Şans",
+      "mtid": 3,
+      "line": 0.0,
+      "idx": 2,
+      "fam": "ÇŞ",
+      "base": 0.551,
+      "edge": 0.133,
+      "why": [
+       "Model beklentisi: Oviedo 1.12, Celta 1.28 gol. Bu seçenek %68 olasılıkla gerçekleşiyor; ligin sıradan bir maçında benzer seçenek %55.",
+       "Form: Oviedo son 5 maçta 1G 1B 3M (7-11 gol); Celta son 5 maçta 1G 2B 2M (3-6 gol).",
+       "Hücum/savunma (son 10+ maç): Oviedo 1.6 atıyor, 2.0 yiyor; Celta 1.0 atıyor, 0.8 yiyor.",
+       "Son ikili maçlar: Celta 0-3 Oviedo, Oviedo 0-0 Celta."
+      ]
+     },
+     {
+      "time": "",
+      "home": "Espanol",
+      "away": "Getafe",
+      "league": "İspanya La Liga",
+      "sel": "KG Yok",
+      "o": 1.51,
+      "p": 0.568,
+      "nid": 3337302,
+      "mk": "Karşılıklı Gol",
+      "mtid": 38,
+      "line": 0.0,
+      "idx": 1,
+      "fam": "KG",
+      "base": 0.455,
+      "edge": 0.114,
+      "why": [
+       "Model beklentisi: Espanol 1.27, Getafe 0.89 gol. Bu seçenek %57 olasılıkla gerçekleşiyor; ligin sıradan bir maçında benzer seçenek %45.",
+       "Form: Espanol son 5 maçta 2G 1B 2M (3-3 gol); Getafe son 5 maçta 1G 1B 3M (4-11 gol).",
+       "Gol temposu (son 10+ maç): Espanol maçlarında ortalama 1.9, Getafe maçlarında 2.4 gol; 2.5 üst oranı %30 / %40, iki takım da gol atma oranı %50 / %40.",
+       "Son ikili maçlar: Espanol 1-2 Getafe, Getafe 0-1 Espanol, Espanol 1-0 Getafe."
+      ]
+     }
+    ]
+   },
+   {
+    "odds": 6.47,
+    "p": 0.2432,
+    "surprise": true,
+    "legs": [
+     {
+      "time": "",
+      "home": "Oviedo",
+      "away": "Celta",
+      "league": "İspanya La Liga",
+      "sel": "ÇŞ X-2",
+      "o": 2.21,
+      "p": 0.684,
+      "nid": 3336452,
+      "mk": "Çifte Şans",
+      "mtid": 3,
+      "line": 0.0,
+      "idx": 2,
+      "fam": "ÇŞ",
+      "base": 0.551,
+      "edge": 0.133,
+      "why": [
+       "Model beklentisi: Oviedo 1.12, Celta 1.28 gol. Bu seçenek %68 olasılıkla gerçekleşiyor; ligin sıradan bir maçında benzer seçenek %55.",
+       "Form: Oviedo son 5 maçta 1G 1B 3M (7-11 gol); Celta son 5 maçta 1G 2B 2M (3-6 gol).",
+       "Hücum/savunma (son 10+ maç): Oviedo 1.6 atıyor, 2.0 yiyor; Celta 1.0 atıyor, 0.8 yiyor.",
+       "Son ikili maçlar: Celta 0-3 Oviedo, Oviedo 0-0 Celta."
+      ]
+     },
+     {
+      "time": "",
+      "home": "Cruz Azul",
+      "away": "Club Leon",
+      "league": "Meksika Liga MX",
+      "sel": "MS1 & 1,5 Üst",
+      "o": 1.89,
+      "p": 0.555,
+      "nid": 3422105,
+      "mk": "Maç Sonucu & 1,5 Alt/Üst",
+      "mtid": 342,
+      "line": 1.5,
+      "idx": 3,
+      "fam": "MS&AÜ",
+      "base": 0.348,
+      "edge": 0.206,
+      "why": [
+       "Model beklentisi: Cruz Azul 2.19, Club Leon 0.99 gol. Bu seçenek %55 olasılıkla gerçekleşiyor; ligin sıradan bir maçında benzer seçenek %35.",
+       "Form: Cruz Azul son 5 maçta 4G 0B 1M (12-5 gol); Club Leon son 5 maçta 1G 2B 2M (5-9 gol).",
+       "Gol temposu (son 10+ maç): Cruz Azul maçlarında ortalama 3.8, Club Leon maçlarında 3.1 gol; 2.5 üst oranı %80 / %50, iki takım da gol atma oranı %60 / %80.",
+       "Son ikili maçlar: Club Leon 0-4 Cruz Azul, Cruz Azul 2-1 Club Leon, Club Leon 2-1 Cruz Azul."
+      ]
+     },
+     {
+      "time": "18:30",
+      "home": "Arsenal",
+      "away": "Sochi",
+      "league": "Rusya Ulusal Ligi",
+      "sel": "2,5 Üst",
+      "o": 1.55,
+      "p": 0.641,
+      "nid": 3330807,
+      "mk": "Alt/Üst 2,5",
+      "mtid": 12,
+      "line": 2.5,
+      "idx": 1,
+      "fam": "AÜ",
+      "base": 0.501,
+      "edge": 0.14,
+      "why": [
+       "Model beklentisi: Arsenal 2.12, Sochi 1.19 gol. Bu seçenek %64 olasılıkla gerçekleşiyor; ligin sıradan bir maçında benzer seçenek %50.",
+       "Form: Arsenal son 5 maçta 4G 1B 0M (7-2 gol); Sochi son 5 maçta 2G 1B 2M (7-7 gol).",
+       "Gol temposu (son 10+ maç): Arsenal maçlarında ortalama 2.1, Sochi maçlarında 2.4 gol; 2.5 üst oranı %40 / %50, iki takım da gol atma oranı %30 / %50.",
+       "Avrupa kupası: takımlar farklı liglerde olduğu için olasılığın yarısı modelden, yarısı Nesine'nin kendi olasılığından geliyor; bu maçta karar oranlardan tam bağımsız değil."
+      ]
+     }
+    ]
+   },
+   {
+    "odds": 2.2,
+    "p": 0.555,
+    "p_model": 0.6843,
+    "mil": true,
+    "legs": [
+     {
+      "time": "",
+      "home": "Oviedo",
+      "away": "Celta",
+      "league": "İspanya La Liga",
+      "sel": "HMS -1 · 2",
+      "o": 2.2,
+      "p": 0.684,
+      "nid": 3336452,
+      "mk": "Handikaplı MS (ev -1)",
+      "mtid": 268,
+      "line": -1.0,
+      "idx": 2,
+      "fam": "HMS",
+      "base": 0.551,
+      "edge": 0.133,
+      "why": [
+       "Model beklentisi: Oviedo 1.12, Celta 1.28 gol. Bu seçenek %68 olasılıkla gerçekleşiyor; ligin sıradan bir maçında benzer seçenek %55.",
+       "Form: Oviedo son 5 maçta 1G 1B 3M (7-11 gol); Celta son 5 maçta 1G 2B 2M (3-6 gol).",
+       "Hücum/savunma (son 10+ maç): Oviedo 1.6 atıyor, 2.0 yiyor; Celta 1.0 atıyor, 0.8 yiyor.",
+       "Son ikili maçlar: Celta 0-3 Oviedo, Oviedo 0-0 Celta."
+      ],
+      "pm": 0.427,
+      "pb": 0.555
+     }
+    ]
+   }
+  ],
+  "saved_on": "2026-11-30",
+  "full": [
+   {
+    "legs": [
+     {
+      "id": 6,
+      "time": "",
+      "home": "Cruz Azul",
+      "away": "Club Leon",
+      "league": "Meksika Liga MX",
+      "sel": "MS1 & 1,5 Üst",
+      "mk": "Maç Sonucu & 1,5 Alt/Üst",
+      "o": 1.89,
+      "p": 0.555,
+      "base": 0.348,
+      "edge": 0.206,
+      "mtid": 342,
+      "line": 1.5,
+      "idx": 3,
+      "fam": "MS&AÜ",
+      "t": "g",
+      "src": "model",
+      "nid": 3422105,
+      "mbs": 2,
+      "why": [
+       "Model beklentisi: Cruz Azul 2.19, Club Leon 0.99 gol. Bu seçenek %55 olasılıkla gerçekleşiyor; ligin sıradan bir maçında benzer seçenek %35.",
+       "Form: Cruz Azul son 5 maçta 4G 0B 1M (12-5 gol); Club Leon son 5 maçta 1G 2B 2M (5-9 gol).",
+       "Gol temposu (son 10+ maç): Cruz Azul maçlarında ortalama 3.8, Club Leon maçlarında 3.1 gol; 2.5 üst oranı %80 / %50, iki takım da gol atma oranı %60 / %80.",
+       "Son ikili maçlar: Club Leon 0-4 Cruz Azul, Cruz Azul 2-1 Club Leon, Club Leon 2-1 Cruz Azul."
+      ]
+     },
+     {
+      "id": 11,
+      "time": "",
+      "home": "Univ. Craiova",
+      "away": "Din. Bucuresti",
+      "league": "Romanya Liga 1",
+      "sel": "MS 1",
+      "mk": "Maç Sonucu",
+      "o": 1.48,
+      "p": 0.598,
+      "base": 0.429,
+      "edge": 0.169,
+      "mtid": 1,
+      "line": 0.0,
+      "idx": 0,
+      "fam": "MS",
+      "t": "g",
+      "src": "model",
+      "nid": 3331880,
+      "mbs": 3,
+      "why": [
+       "Model beklentisi: Univ. Craiova 1.74, Din. Bucuresti 0.77 gol. Bu seçenek %60 olasılıkla gerçekleşiyor; ligin sıradan bir maçında benzer seçenek %43.",
+       "Form: Univ. Craiova son 5 maçta 4G 1B 0M (15-3 gol); Din. Bucuresti son 5 maçta 2G 2B 1M (7-6 gol).",
+       "Hücum/savunma (son 10+ maç): Univ. Craiova 2.7 atıyor, 0.4 yiyor; Din. Bucuresti 1.4 atıyor, 0.9 yiyor.",
+       "Son ikili maçlar: Din. Bucuresti 1-1 Univ. Craiova, Univ. Craiova 2-2 Din. Bucuresti, Univ. Craiova 2-1 Din. Bucuresti."
+      ]
+     },
+     {
+      "id": 41,
+      "time": "18:30",
+      "home": "Arsenal",
+      "away": "Sochi",
+      "league": "Rusya Ulusal Ligi",
+      "sel": "2,5 Üst",
+      "mk": "Alt/Üst 2,5",
+      "o": 1.55,
+      "p": 0.641,
+      "base": 0.501,
+      "edge": 0.14,
+      "mtid": 12,
+      "line": 2.5,
+      "idx": 1,
+      "fam": "AÜ",
+      "t": "g",
+      "src": "blend",
+      "nid": 3330807,
+      "mbs": 3,
+      "why": [
+       "Model beklentisi: Arsenal 2.12, Sochi 1.19 gol. Bu seçenek %64 olasılıkla gerçekleşiyor; ligin sıradan bir maçında benzer seçenek %50.",
+       "Form: Arsenal son 5 maçta 4G 1B 0M (7-2 gol); Sochi son 5 maçta 2G 1B 2M (7-7 gol).",
+       "Gol temposu (son 10+ maç): Arsenal maçlarında ortalama 2.1, Sochi maçlarında 2.4 gol; 2.5 üst oranı %40 / %50, iki takım da gol atma oranı %30 / %50.",
+       "Avrupa kupası: takımlar farklı liglerde olduğu için olasılığın yarısı modelden, yarısı Nesine'nin kendi olasılığından geliyor; bu maçta karar oranlardan tam bağımsız değil."
+      ]
+     }
+    ],
+    "odds": 4.34,
+    "date": "2026-11-30",
+    "p": 0.2125,
+    "ev": 0.92,
+    "score": 0.515
+   },
+   {
+    "legs": [
+     {
+      "id": 0,
+      "time": "",
+      "home": "Boca Juniors",
+      "away": "Gimnasia L.P.",
+      "league": "Arjantin Primera",
+      "sel": "MS 1",
+      "mk": "Maç Sonucu",
+      "o": 1.2,
+      "p": 0.574,
+      "base": 0.423,
+      "edge": 0.151,
+      "mtid": 1,
+      "line": 0.0,
+      "idx": 0,
+      "fam": "MS",
+      "t": "g",
+      "src": "model",
+      "nid": 3429386,
+      "mbs": 2,
+      "why": [
+       "Model beklentisi: Boca Juniors 1.61, Gimnasia L.P. 0.74 gol. Bu seçenek %57 olasılıkla gerçekleşiyor; ligin sıradan bir maçında benzer seçenek %42.",
+       "Form: Boca Juniors son 5 maçta 5G 0B 0M (7-1 gol); Gimnasia L.P. son 5 maçta 4G 1B 0M (10-5 gol).",
+       "Hücum/savunma (son 10+ maç): Boca Juniors 1.9 atıyor, 0.6 yiyor; Gimnasia L.P. 1.7 atıyor, 1.1 yiyor.",
+       "Son ikili maçlar: Boca Juniors 1-0 Gimnasia L.P., Gimnasia L.P. 1-3 Boca Juniors, Gimnasia L.P. 1-2 Boca Juniors."
+      ]
+     },
+     {
+      "id": 12,
+      "time": "",
+      "home": "Oviedo",
+      "away": "Celta",
+      "league": "İspanya La Liga",
+      "sel": "ÇŞ X-2",
+      "mk": "Çifte Şans",
+      "o": 2.21,
+      "p": 0.684,
+      "base": 0.551,
+      "edge": 0.133,
+      "mtid": 3,
+      "line": 0.0,
+      "idx": 2,
+      "fam": "ÇŞ",
+      "t": "g",
+      "src": "model",
+      "nid": 3336452,
+      "mbs": 1,
+      "why": [
+       "Model beklentisi: Oviedo 1.12, Celta 1.28 gol. Bu seçenek %68 olasılıkla gerçekleşiyor; ligin sıradan bir maçında benzer seçenek %55.",
+       "Form: Oviedo son 5 maçta 1G 1B 3M (7-11 gol); Celta son 5 maçta 1G 2B 2M (3-6 gol).",
+       "Hücum/savunma (son 10+ maç): Oviedo 1.6 atıyor, 2.0 yiyor; Celta 1.0 atıyor, 0.8 yiyor.",
+       "Son ikili maçlar: Celta 0-3 Oviedo, Oviedo 0-0 Celta."
+      ]
+     },
+     {
+      "id": 13,
+      "time": "",
+      "home": "Espanol",
+      "away": "Getafe",
+      "league": "İspanya La Liga",
+      "sel": "KG Yok",
+      "mk": "Karşılıklı Gol",
+      "o": 1.51,
+      "p": 0.568,
+      "base": 0.455,
+      "edge": 0.114,
+      "mtid": 38,
+      "line": 0.0,
+      "idx": 1,
+      "fam": "KG",
+      "t": "g",
+      "src": "model",
+      "nid": 3337302,
+      "mbs": 1,
+      "why": [
+       "Model beklentisi: Espanol 1.27, Getafe 0.89 gol. Bu seçenek %57 olasılıkla gerçekleşiyor; ligin sıradan bir maçında benzer seçenek %45.",
+       "Form: Espanol son 5 maçta 2G 1B 2M (3-3 gol); Getafe son 5 maçta 1G 1B 3M (4-11 gol).",
+       "Gol temposu (son 10+ maç): Espanol maçlarında ortalama 1.9, Getafe maçlarında 2.4 gol; 2.5 üst oranı %30 / %40, iki takım da gol atma oranı %50 / %40.",
+       "Son ikili maçlar: Espanol 1-2 Getafe, Getafe 0-1 Espanol, Espanol 1-0 Getafe."
+      ]
+     }
+    ],
+    "odds": 4.0,
+    "date": "2026-11-30",
+    "p": 0.2234,
+    "ev": 0.89,
+    "score": 0.298
+   },
+   {
+    "legs": [
+     {
+      "id": 12,
+      "time": "",
+      "home": "Oviedo",
+      "away": "Celta",
+      "league": "İspanya La Liga",
+      "sel": "ÇŞ X-2",
+      "mk": "Çifte Şans",
+      "o": 2.21,
+      "p": 0.684,
+      "base": 0.551,
+      "edge": 0.133,
+      "mtid": 3,
+      "line": 0.0,
+      "idx": 2,
+      "fam": "ÇŞ",
+      "t": "g",
+      "src": "model",
+      "nid": 3336452,
+      "mbs": 1,
+      "why": [
+       "Model beklentisi: Oviedo 1.12, Celta 1.28 gol. Bu seçenek %68 olasılıkla gerçekleşiyor; ligin sıradan bir maçında benzer seçenek %55.",
+       "Form: Oviedo son 5 maçta 1G 1B 3M (7-11 gol); Celta son 5 maçta 1G 2B 2M (3-6 gol).",
+       "Hücum/savunma (son 10+ maç): Oviedo 1.6 atıyor, 2.0 yiyor; Celta 1.0 atıyor, 0.8 yiyor.",
+       "Son ikili maçlar: Celta 0-3 Oviedo, Oviedo 0-0 Celta."
+      ]
+     },
+     {
+      "id": 6,
+      "time": "",
+      "home": "Cruz Azul",
+      "away": "Club Leon",
+      "league": "Meksika Liga MX",
+      "sel": "MS1 & 1,5 Üst",
+      "mk": "Maç Sonucu & 1,5 Alt/Üst",
+      "o": 1.89,
+      "p": 0.555,
+      "base": 0.348,
+      "edge": 0.206,
+      "mtid": 342,
+      "line": 1.5,
+      "idx": 3,
+      "fam": "MS&AÜ",
+      "t": "g",
+      "src": "model",
+      "nid": 3422105,
+      "mbs": 2,
+      "why": [
+       "Model beklentisi: Cruz Azul 2.19, Club Leon 0.99 gol. Bu seçenek %55 olasılıkla gerçekleşiyor; ligin sıradan bir maçında benzer seçenek %35.",
+       "Form: Cruz Azul son 5 maçta 4G 0B 1M (12-5 gol); Club Leon son 5 maçta 1G 2B 2M (5-9 gol).",
+       "Gol temposu (son 10+ maç): Cruz Azul maçlarında ortalama 3.8, Club Leon maçlarında 3.1 gol; 2.5 üst oranı %80 / %50, iki takım da gol atma oranı %60 / %80.",
+       "Son ikili maçlar: Club Leon 0-4 Cruz Azul, Cruz Azul 2-1 Club Leon, Club Leon 2-1 Cruz Azul."
+      ]
+     },
+     {
+      "id": 41,
+      "time": "18:30",
+      "home": "Arsenal",
+      "away": "Sochi",
+      "league": "Rusya Ulusal Ligi",
+      "sel": "2,5 Üst",
+      "mk": "Alt/Üst 2,5",
+      "o": 1.55,
+      "p": 0.641,
+      "base": 0.501,
+      "edge": 0.14,
+      "mtid": 12,
+      "line": 2.5,
+      "idx": 1,
+      "fam": "AÜ",
+      "t": "g",
+      "src": "blend",
+      "nid": 3330807,
+      "mbs": 3,
+      "why": [
+       "Model beklentisi: Arsenal 2.12, Sochi 1.19 gol. Bu seçenek %64 olasılıkla gerçekleşiyor; ligin sıradan bir maçında benzer seçenek %50.",
+       "Form: Arsenal son 5 maçta 4G 1B 0M (7-2 gol); Sochi son 5 maçta 2G 1B 2M (7-7 gol).",
+       "Gol temposu (son 10+ maç): Arsenal maçlarında ortalama 2.1, Sochi maçlarında 2.4 gol; 2.5 üst oranı %40 / %50, iki takım da gol atma oranı %30 / %50.",
+       "Avrupa kupası: takımlar farklı liglerde olduğu için olasılığın yarısı modelden, yarısı Nesine'nin kendi olasılığından geliyor; bu maçta karar oranlardan tam bağımsız değil."
+      ]
+     }
+    ],
+    "odds": 6.47,
+    "date": "2026-11-30",
+    "p": 0.2432,
+    "ev": 1.57,
+    "score": 0.243,
+    "surprise": true
+   }
+  ],
+  "mil_saved_on": "2026-11-30"
  }
 }
