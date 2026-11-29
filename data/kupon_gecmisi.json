@@ -13086,5 +13086,898 @@
    }
   ],
   "mil_saved_on": "2026-11-28"
+ },
+ "2026-11-29": {
+  "list": [
+   {
+    "odds": 3.08,
+    "p": 0.2267,
+    "legs": [
+     {
+      "time": "",
+      "home": "Coritiba",
+      "away": "Flamengo RJ",
+      "league": "Brezilya Serie A",
+      "sel": "MS 2",
+      "o": 1.55,
+      "p": 0.555,
+      "nid": 3336982,
+      "mk": "Maç Sonucu",
+      "mtid": 1,
+      "line": 0.0,
+      "idx": 2,
+      "fam": "MS",
+      "base": 0.25,
+      "edge": 0.305,
+      "why": [
+       "Model beklentisi: Coritiba 0.96, Flamengo RJ 1.75 gol. Bu seçenek %56 olasılıkla gerçekleşiyor; ligin sıradan bir maçında benzer seçenek %25.",
+       "Form: Coritiba son 5 maçta 2G 0B 3M (3-3 gol); Flamengo RJ son 5 maçta 4G 1B 0M (13-6 gol).",
+       "Hücum/savunma (son 10+ maç): Coritiba 0.7 atıyor, 1.7 yiyor; Flamengo RJ 2.3 atıyor, 1.0 yiyor.",
+       "Son ikili maçlar: Flamengo RJ 3-0 Coritiba, Coritiba 2-3 Flamengo RJ, Flamengo RJ 3-0 Coritiba."
+      ]
+     },
+     {
+      "time": "",
+      "home": "Viking",
+      "away": "Valerenga",
+      "league": "Norveç Eliteserien",
+      "sel": "MS1 & 2,5 Üst",
+      "o": 1.35,
+      "p": 0.598,
+      "nid": 3336691,
+      "mk": "Maç Sonucu & 2,5 Alt/Üst",
+      "mtid": 343,
+      "line": 2.5,
+      "idx": 3,
+      "fam": "MS&AÜ",
+      "base": 0.321,
+      "edge": 0.277,
+      "why": [
+       "Model beklentisi: Viking 2.84, Valerenga 1.13 gol. Bu seçenek %60 olasılıkla gerçekleşiyor; ligin sıradan bir maçında benzer seçenek %32.",
+       "Form: Viking son 5 maçta 3G 0B 2M (15-10 gol); Valerenga son 5 maçta 3G 0B 2M (9-4 gol).",
+       "Gol temposu (son 10+ maç): Viking maçlarında ortalama 4.4, Valerenga maçlarında 3.1 gol; 2.5 üst oranı %80 / %60, iki takım da gol atma oranı %80 / %60.",
+       "Son ikili maçlar: Valerenga 0-1 Viking, Viking 5-1 Valerenga, Valerenga 3-1 Viking."
+      ]
+     },
+     {
+      "time": "19:00",
+      "home": "Villarreal",
+      "away": "Eldense",
+      "league": "İspanya 3. Federasyon",
+      "sel": "Ev 1,5 Üst",
+      "o": 1.47,
+      "p": 0.683,
+      "nid": 3336004,
+      "mk": "Ev Sahibi 1,5 Gol Alt/Üst",
+      "mtid": 20,
+      "line": 1.5,
+      "idx": 1,
+      "fam": "TAKIM",
+      "base": 0.443,
+      "edge": 0.24,
+      "why": [
+       "Model beklentisi: Villarreal 2.36, Eldense 0.80 gol. Bu seçenek %68 olasılıkla gerçekleşiyor; ligin sıradan bir maçında benzer seçenek %44.",
+       "Form: Villarreal son 5 maçta 2G 1B 2M (6-5 gol); Eldense son 5 maçta 1G 0B 4M (2-8 gol).",
+       "Gol temposu (son 10+ maç): Villarreal maçlarında ortalama 2.8, Eldense maçlarında 2.7 gol; 2.5 üst oranı %60 / %40, iki takım da gol atma oranı %60 / %40.",
+       "Avrupa kupası: takımlar farklı liglerde olduğu için olasılığın yarısı modelden, yarısı Nesine'nin kendi olasılığından geliyor; bu maçta karar oranlardan tam bağımsız değil."
+      ]
+     }
+    ]
+   },
+   {
+    "odds": 3.89,
+    "p": 0.2638,
+    "legs": [
+     {
+      "time": "",
+      "home": "Fenerbahce",
+      "away": "Erzurumspor",
+      "league": "Türkiye Süper Lig",
+      "sel": "2Y 1",
+      "o": 1.37,
+      "p": 0.561,
+      "nid": 3336189,
+      "mk": "2. Yarı Sonucu",
+      "mtid": 9,
+      "line": 0.0,
+      "idx": 0,
+      "fam": "2Y",
+      "base": 0.369,
+      "edge": 0.192,
+      "why": [
+       "Model beklentisi: Fenerbahce 2.33, Erzurumspor 0.88 gol. Bu seçenek %56 olasılıkla gerçekleşiyor; ligin sıradan bir maçında benzer seçenek %37.",
+       "Form: Fenerbahce son 5 maçta 2G 1B 2M (12-6 gol); Erzurumspor son 5 maçta 2G 0B 3M (7-7 gol).",
+       "Hücum/savunma (son 10+ maç): Fenerbahce 2.6 atıyor, 0.8 yiyor; Erzurumspor 1.0 atıyor, 1.1 yiyor.",
+       "Yarı hesabı: ligde goller ilk yarıda ev sahibinde %45, deplasmanda %43 oranında atılıyor (geçmiş maçların yarı skorlarından)."
+      ]
+     },
+     {
+      "time": "",
+      "home": "Halmstad",
+      "away": "Mjallby",
+      "league": "İsveç Allsvenskan",
+      "sel": "ÇŞ X-2",
+      "o": 2.12,
+      "p": 0.759,
+      "nid": 3337013,
+      "mk": "Çifte Şans",
+      "mtid": 3,
+      "line": 0.0,
+      "idx": 2,
+      "fam": "ÇŞ",
+      "base": 0.559,
+      "edge": 0.2,
+      "why": [
+       "Model beklentisi: Halmstad 0.89, Mjallby 1.34 gol. Bu seçenek %76 olasılıkla gerçekleşiyor; ligin sıradan bir maçında benzer seçenek %56.",
+       "Form: Halmstad son 5 maçta 3G 0B 2M (7-7 gol); Mjallby son 5 maçta 1G 3B 1M (3-4 gol).",
+       "Hücum/savunma (son 10+ maç): Halmstad 1.0 atıyor, 1.7 yiyor; Mjallby 0.6 atıyor, 1.1 yiyor.",
+       "Son ikili maçlar: Mjallby 2-0 Halmstad, Mjallby 1-0 Halmstad, Halmstad 1-3 Mjallby."
+      ]
+     },
+     {
+      "time": "",
+      "home": "Arezzo",
+      "away": "Pisa",
+      "league": "İtalya Serie B",
+      "sel": "Dep bir yarıyı kazanır",
+      "o": 1.34,
+      "p": 0.62,
+      "nid": 3336606,
+      "mk": "Deplasman Herhangi Bir Yarıyı Kazanır",
+      "mtid": 585,
+      "line": 0.0,
+      "idx": 0,
+      "fam": "YARI",
+      "base": 0.435,
+      "edge": 0.184,
+      "why": [
+       "Model beklentisi: Arezzo 1.02, Pisa 1.55 gol. Bu seçenek %62 olasılıkla gerçekleşiyor; ligin sıradan bir maçında benzer seçenek %44.",
+       "Form: Arezzo son 5 maçta 0G 2B 3M (2-7 gol); Pisa son 5 maçta 1G 3B 1M (7-8 gol).",
+       "Gol temposu (son 10+ maç): Arezzo maçlarında ortalama 2.1, Pisa maçlarında 3.3 gol; 2.5 üst oranı %50 / %60, iki takım da gol atma oranı %40 / %70.",
+       "Yarı hesabı: ligde goller ilk yarıda ev sahibinde %45, deplasmanda %46 oranında atılıyor (geçmiş maçların yarı skorlarından)."
+      ]
+     }
+    ]
+   },
+   {
+    "odds": 3.14,
+    "p": 0.2368,
+    "legs": [
+     {
+      "time": "",
+      "home": "Sturm Graz",
+      "away": "Tirol",
+      "league": "Avusturya Bundesliga",
+      "sel": "MS 1",
+      "o": 1.42,
+      "p": 0.652,
+      "nid": 3336266,
+      "mk": "Maç Sonucu",
+      "mtid": 1,
+      "line": 0.0,
+      "idx": 0,
+      "fam": "MS",
+      "base": 0.425,
+      "edge": 0.226,
+      "why": [
+       "Model beklentisi: Sturm Graz 2.10, Tirol 0.87 gol. Bu seçenek %65 olasılıkla gerçekleşiyor; ligin sıradan bir maçında benzer seçenek %43.",
+       "Form: Sturm Graz son 5 maçta 1G 2B 2M (12-9 gol); Tirol son 5 maçta 1G 2B 2M (5-5 gol).",
+       "Hücum/savunma (son 10+ maç): Sturm Graz 1.8 atıyor, 1.7 yiyor; Tirol 1.3 atıyor, 1.2 yiyor.",
+       "Son ikili maçlar: Tirol 1-1 Sturm Graz, Tirol 1-0 Sturm Graz, Sturm Graz 1-3 Tirol."
+      ]
+     },
+     {
+      "time": "",
+      "home": "Swansea",
+      "away": "Cardiff",
+      "league": "İngiltere Championship",
+      "sel": "2,5 Üst",
+      "o": 1.33,
+      "p": 0.64,
+      "nid": 3336928,
+      "mk": "Alt/Üst 2,5",
+      "mtid": 12,
+      "line": 2.5,
+      "idx": 1,
+      "fam": "AÜ",
+      "base": 0.478,
+      "edge": 0.162,
+      "why": [
+       "Model beklentisi: Swansea 1.85, Cardiff 1.45 gol. Bu seçenek %64 olasılıkla gerçekleşiyor; ligin sıradan bir maçında benzer seçenek %48.",
+       "Form: Swansea son 5 maçta 1G 1B 3M (9-9 gol); Cardiff son 5 maçta 1G 1B 3M (9-16 gol).",
+       "Gol temposu (son 10+ maç): Swansea maçlarında ortalama 3.1, Cardiff maçlarında 4.3 gol; 2.5 üst oranı %80 / %90, iki takım da gol atma oranı %60 / %70.",
+       "Son ikili maçlar: Cardiff 3-0 Swansea, Swansea 1-1 Cardiff."
+      ]
+     },
+     {
+      "time": "",
+      "home": "Nagoya Grampus",
+      "away": "Avispa Fukuoka",
+      "league": "Japonya J1 Lig",
+      "sel": "KG Yok",
+      "o": 1.66,
+      "p": 0.568,
+      "nid": 3335930,
+      "mk": "Karşılıklı Gol",
+      "mtid": 38,
+      "line": 0.0,
+      "idx": 1,
+      "fam": "KG",
+      "base": 0.46,
+      "edge": 0.107,
+      "why": [
+       "Model beklentisi: Nagoya Grampus 1.25, Avispa Fukuoka 0.91 gol. Bu seçenek %57 olasılıkla gerçekleşiyor; ligin sıradan bir maçında benzer seçenek %46.",
+       "Form: Nagoya Grampus son 5 maçta 1G 2B 2M (4-7 gol); Avispa Fukuoka son 5 maçta 0G 1B 4M (3-10 gol).",
+       "Gol temposu (son 10+ maç): Nagoya Grampus maçlarında ortalama 2.3, Avispa Fukuoka maçlarında 2.4 gol; 2.5 üst oranı %40 / %60, iki takım da gol atma oranı %60 / %50.",
+       "Son ikili maçlar: Nagoya Grampus 1-0 Avispa Fukuoka, Avispa Fukuoka 1-1 Nagoya Grampus, Avispa Fukuoka 1-0 Nagoya Grampus."
+      ]
+     }
+    ]
+   },
+   {
+    "odds": 3.53,
+    "p": 0.2369,
+    "legs": [
+     {
+      "time": "",
+      "home": "Kawasaki Frontale",
+      "away": "Gamba Osaka",
+      "league": "Japonya J1 Lig",
+      "sel": "Ev 1,5 Üst",
+      "o": 1.49,
+      "p": 0.616,
+      "nid": 3335815,
+      "mk": "Ev Sahibi 1,5 Gol Alt/Üst",
+      "mtid": 20,
+      "line": 1.5,
+      "idx": 1,
+      "fam": "TAKIM",
+      "base": 0.408,
+      "edge": 0.208,
+      "why": [
+       "Model beklentisi: Kawasaki Frontale 2.08, Gamba Osaka 1.33 gol. Bu seçenek %62 olasılıkla gerçekleşiyor; ligin sıradan bir maçında benzer seçenek %41.",
+       "Form: Kawasaki Frontale son 5 maçta 3G 0B 2M (8-8 gol); Gamba Osaka son 5 maçta 1G 2B 2M (6-7 gol).",
+       "Gol temposu (son 10+ maç): Kawasaki Frontale maçlarında ortalama 3.5, Gamba Osaka maçlarında 2.4 gol; 2.5 üst oranı %80 / %40, iki takım da gol atma oranı %80 / %40.",
+       "Son ikili maçlar: Gamba Osaka 2-1 Kawasaki Frontale, Kawasaki Frontale 2-2 Gamba Osaka, Kawasaki Frontale 1-1 Gamba Osaka."
+      ]
+     },
+     {
+      "time": "",
+      "home": "Brann",
+      "away": "Kristiansund",
+      "league": "Norveç Eliteserien",
+      "sel": "MS1 & 1,5 Üst",
+      "o": 1.53,
+      "p": 0.58,
+      "nid": 3336848,
+      "mk": "Maç Sonucu & 1,5 Alt/Üst",
+      "mtid": 342,
+      "line": 1.5,
+      "idx": 3,
+      "fam": "MS&AÜ",
+      "base": 0.395,
+      "edge": 0.185,
+      "why": [
+       "Model beklentisi: Brann 2.36, Kristiansund 1.09 gol. Bu seçenek %58 olasılıkla gerçekleşiyor; ligin sıradan bir maçında benzer seçenek %39.",
+       "Form: Brann son 5 maçta 2G 1B 2M (12-13 gol); Kristiansund son 5 maçta 2G 2B 1M (10-10 gol).",
+       "Gol temposu (son 10+ maç): Brann maçlarında ortalama 3.5, Kristiansund maçlarında 4.3 gol; 2.5 üst oranı %70 / %80, iki takım da gol atma oranı %70 / %80.",
+       "Son ikili maçlar: Kristiansund 3-2 Brann, Kristiansund 2-2 Brann, Brann 4-2 Kristiansund."
+      ]
+     },
+     {
+      "time": "14:00",
+      "home": "Cordoba",
+      "away": "Sevilla",
+      "league": "İspanya 3. Federasyon",
+      "sel": "HMS -1 · 2",
+      "o": 1.55,
+      "p": 0.663,
+      "nid": 3337002,
+      "mk": "Handikaplı MS (ev -1)",
+      "mtid": 268,
+      "line": -1.0,
+      "idx": 2,
+      "fam": "HMS",
+      "base": 0.56,
+      "edge": 0.103,
+      "why": [
+       "Model beklentisi: Cordoba 1.35, Sevilla 1.48 gol. Bu seçenek %66 olasılıkla gerçekleşiyor; ligin sıradan bir maçında benzer seçenek %56.",
+       "Form: Cordoba son 5 maçta 3G 2B 0M (13-5 gol); Sevilla son 5 maçta 1G 2B 2M (5-8 gol).",
+       "Hücum/savunma (son 10+ maç): Cordoba 2.1 atıyor, 1.3 yiyor; Sevilla 1.2 atıyor, 1.5 yiyor.",
+       "Avrupa kupası: takımlar farklı liglerde olduğu için olasılığın yarısı modelden, yarısı Nesine'nin kendi olasılığından geliyor; bu maçta karar oranlardan tam bağımsız değil."
+      ]
+     }
+    ]
+   },
+   {
+    "odds": 6.23,
+    "p": 0.2464,
+    "surprise": true,
+    "legs": [
+     {
+      "time": "",
+      "home": "Halmstad",
+      "away": "Mjallby",
+      "league": "İsveç Allsvenskan",
+      "sel": "ÇŞ X-2",
+      "o": 2.12,
+      "p": 0.759,
+      "nid": 3337013,
+      "mk": "Çifte Şans",
+      "mtid": 3,
+      "line": 0.0,
+      "idx": 2,
+      "fam": "ÇŞ",
+      "base": 0.559,
+      "edge": 0.2,
+      "why": [
+       "Model beklentisi: Halmstad 0.89, Mjallby 1.34 gol. Bu seçenek %76 olasılıkla gerçekleşiyor; ligin sıradan bir maçında benzer seçenek %56.",
+       "Form: Halmstad son 5 maçta 3G 0B 2M (7-7 gol); Mjallby son 5 maçta 1G 3B 1M (3-4 gol).",
+       "Hücum/savunma (son 10+ maç): Halmstad 1.0 atıyor, 1.7 yiyor; Mjallby 0.6 atıyor, 1.1 yiyor.",
+       "Son ikili maçlar: Mjallby 2-0 Halmstad, Mjallby 1-0 Halmstad, Halmstad 1-3 Mjallby."
+      ]
+     },
+     {
+      "time": "",
+      "home": "Den Haag",
+      "away": "Utrecht",
+      "league": "Hollanda Eredivisie",
+      "sel": "Dep 1,5 Üst",
+      "o": 1.77,
+      "p": 0.572,
+      "nid": 3336660,
+      "mk": "Deplasman 1,5 Gol Alt/Üst",
+      "mtid": 29,
+      "line": 1.5,
+      "idx": 1,
+      "fam": "TAKIM",
+      "base": 0.426,
+      "edge": 0.146,
+      "why": [
+       "Model beklentisi: Den Haag 1.58, Utrecht 1.92 gol. Bu seçenek %57 olasılıkla gerçekleşiyor; ligin sıradan bir maçında benzer seçenek %43.",
+       "Form: Den Haag son 5 maçta 2G 0B 3M (7-9 gol); Utrecht son 5 maçta 1G 1B 3M (9-12 gol).",
+       "Gol temposu (son 10+ maç): Den Haag maçlarında ortalama 3.3, Utrecht maçlarında 4.6 gol; 2.5 üst oranı %70 / %90, iki takım da gol atma oranı %70 / %90."
+      ]
+     },
+     {
+      "time": "",
+      "home": "Nagoya Grampus",
+      "away": "Avispa Fukuoka",
+      "league": "Japonya J1 Lig",
+      "sel": "KG Yok",
+      "o": 1.66,
+      "p": 0.568,
+      "nid": 3335930,
+      "mk": "Karşılıklı Gol",
+      "mtid": 38,
+      "line": 0.0,
+      "idx": 1,
+      "fam": "KG",
+      "base": 0.46,
+      "edge": 0.107,
+      "why": [
+       "Model beklentisi: Nagoya Grampus 1.25, Avispa Fukuoka 0.91 gol. Bu seçenek %57 olasılıkla gerçekleşiyor; ligin sıradan bir maçında benzer seçenek %46.",
+       "Form: Nagoya Grampus son 5 maçta 1G 2B 2M (4-7 gol); Avispa Fukuoka son 5 maçta 0G 1B 4M (3-10 gol).",
+       "Gol temposu (son 10+ maç): Nagoya Grampus maçlarında ortalama 2.3, Avispa Fukuoka maçlarında 2.4 gol; 2.5 üst oranı %40 / %60, iki takım da gol atma oranı %60 / %50.",
+       "Son ikili maçlar: Nagoya Grampus 1-0 Avispa Fukuoka, Avispa Fukuoka 1-1 Nagoya Grampus, Avispa Fukuoka 1-0 Nagoya Grampus."
+      ]
+     }
+    ]
+   },
+   {
+    "odds": 2.01,
+    "p": 0.4935,
+    "p_model": 0.5451,
+    "mil": true,
+    "legs": [
+     {
+      "time": "",
+      "home": "Halmstad",
+      "away": "Mjallby",
+      "league": "İsveç Allsvenskan",
+      "sel": "İY X-2",
+      "o": 1.52,
+      "p": 0.796,
+      "nid": 3337013,
+      "mk": "1. Yarı Çifte Şans",
+      "mtid": 8,
+      "line": 0.0,
+      "idx": 2,
+      "fam": "İY ÇŞ",
+      "base": 0.656,
+      "edge": 0.14,
+      "why": [
+       "Model beklentisi: Halmstad 0.89, Mjallby 1.34 gol. Bu seçenek %80 olasılıkla gerçekleşiyor; ligin sıradan bir maçında benzer seçenek %66.",
+       "Form: Halmstad son 5 maçta 3G 0B 2M (7-7 gol); Mjallby son 5 maçta 1G 3B 1M (3-4 gol).",
+       "Hücum/savunma (son 10+ maç): Halmstad 1.0 atıyor, 1.7 yiyor; Mjallby 0.6 atıyor, 1.1 yiyor.",
+       "Son ikili maçlar: Mjallby 2-0 Halmstad, Mjallby 1-0 Halmstad, Halmstad 1-3 Mjallby.",
+       "Yarı hesabı: ligde goller ilk yarıda ev sahibinde %45, deplasmanda %44 oranında atılıyor (geçmiş maçların yarı skorlarından)."
+      ],
+      "pm": 0.618,
+      "pb": 0.707
+     },
+     {
+      "time": "",
+      "home": "Kawasaki Frontale",
+      "away": "Gamba Osaka",
+      "league": "Japonya J1 Lig",
+      "sel": "Ev bir yarıyı kazanır",
+      "o": 1.32,
+      "p": 0.684,
+      "nid": 3335815,
+      "mk": "Ev Sahibi Herhangi Bir Yarıyı Kazanır",
+      "mtid": 584,
+      "line": 0.0,
+      "idx": 0,
+      "fam": "YARI",
+      "base": 0.547,
+      "edge": 0.137,
+      "why": [
+       "Model beklentisi: Kawasaki Frontale 2.08, Gamba Osaka 1.33 gol. Bu seçenek %68 olasılıkla gerçekleşiyor; ligin sıradan bir maçında benzer seçenek %55.",
+       "Form: Kawasaki Frontale son 5 maçta 3G 0B 2M (8-8 gol); Gamba Osaka son 5 maçta 1G 2B 2M (6-7 gol).",
+       "Gol temposu (son 10+ maç): Kawasaki Frontale maçlarında ortalama 3.5, Gamba Osaka maçlarında 2.4 gol; 2.5 üst oranı %80 / %40, iki takım da gol atma oranı %80 / %40.",
+       "Son ikili maçlar: Gamba Osaka 2-1 Kawasaki Frontale, Kawasaki Frontale 2-2 Gamba Osaka, Kawasaki Frontale 1-1 Gamba Osaka.",
+       "Yarı hesabı: ligde goller ilk yarıda ev sahibinde %45, deplasmanda %44 oranında atılıyor (geçmiş maçların yarı skorlarından)."
+      ],
+      "pm": 0.712,
+      "pb": 0.698
+     }
+    ]
+   }
+  ],
+  "saved_on": "2026-11-29",
+  "full": [
+   {
+    "legs": [
+     {
+      "id": 7,
+      "time": "",
+      "home": "Coritiba",
+      "away": "Flamengo RJ",
+      "league": "Brezilya Serie A",
+      "sel": "MS 2",
+      "mk": "Maç Sonucu",
+      "o": 1.55,
+      "p": 0.555,
+      "base": 0.25,
+      "edge": 0.305,
+      "mtid": 1,
+      "line": 0.0,
+      "idx": 2,
+      "fam": "MS",
+      "t": "g",
+      "src": "model",
+      "nid": 3336982,
+      "mbs": 1,
+      "why": [
+       "Model beklentisi: Coritiba 0.96, Flamengo RJ 1.75 gol. Bu seçenek %56 olasılıkla gerçekleşiyor; ligin sıradan bir maçında benzer seçenek %25.",
+       "Form: Coritiba son 5 maçta 2G 0B 3M (3-3 gol); Flamengo RJ son 5 maçta 4G 1B 0M (13-6 gol).",
+       "Hücum/savunma (son 10+ maç): Coritiba 0.7 atıyor, 1.7 yiyor; Flamengo RJ 2.3 atıyor, 1.0 yiyor.",
+       "Son ikili maçlar: Flamengo RJ 3-0 Coritiba, Coritiba 2-3 Flamengo RJ, Flamengo RJ 3-0 Coritiba."
+      ]
+     },
+     {
+      "id": 51,
+      "time": "",
+      "home": "Viking",
+      "away": "Valerenga",
+      "league": "Norveç Eliteserien",
+      "sel": "MS1 & 2,5 Üst",
+      "mk": "Maç Sonucu & 2,5 Alt/Üst",
+      "o": 1.35,
+      "p": 0.598,
+      "base": 0.321,
+      "edge": 0.277,
+      "mtid": 343,
+      "line": 2.5,
+      "idx": 3,
+      "fam": "MS&AÜ",
+      "t": "g",
+      "src": "model",
+      "nid": 3336691,
+      "mbs": 2,
+      "why": [
+       "Model beklentisi: Viking 2.84, Valerenga 1.13 gol. Bu seçenek %60 olasılıkla gerçekleşiyor; ligin sıradan bir maçında benzer seçenek %32.",
+       "Form: Viking son 5 maçta 3G 0B 2M (15-10 gol); Valerenga son 5 maçta 3G 0B 2M (9-4 gol).",
+       "Gol temposu (son 10+ maç): Viking maçlarında ortalama 4.4, Valerenga maçlarında 3.1 gol; 2.5 üst oranı %80 / %60, iki takım da gol atma oranı %80 / %60.",
+       "Son ikili maçlar: Valerenga 0-1 Viking, Viking 5-1 Valerenga, Valerenga 3-1 Viking."
+      ]
+     },
+     {
+      "id": 221,
+      "time": "19:00",
+      "home": "Villarreal",
+      "away": "Eldense",
+      "league": "İspanya 3. Federasyon",
+      "sel": "Ev 1,5 Üst",
+      "mk": "Ev Sahibi 1,5 Gol Alt/Üst",
+      "o": 1.47,
+      "p": 0.683,
+      "base": 0.443,
+      "edge": 0.24,
+      "mtid": 20,
+      "line": 1.5,
+      "idx": 1,
+      "fam": "TAKIM",
+      "t": "g",
+      "src": "blend",
+      "nid": 3336004,
+      "mbs": 3,
+      "why": [
+       "Model beklentisi: Villarreal 2.36, Eldense 0.80 gol. Bu seçenek %68 olasılıkla gerçekleşiyor; ligin sıradan bir maçında benzer seçenek %44.",
+       "Form: Villarreal son 5 maçta 2G 1B 2M (6-5 gol); Eldense son 5 maçta 1G 0B 4M (2-8 gol).",
+       "Gol temposu (son 10+ maç): Villarreal maçlarında ortalama 2.8, Eldense maçlarında 2.7 gol; 2.5 üst oranı %60 / %40, iki takım da gol atma oranı %60 / %40.",
+       "Avrupa kupası: takımlar farklı liglerde olduğu için olasılığın yarısı modelden, yarısı Nesine'nin kendi olasılığından geliyor; bu maçta karar oranlardan tam bağımsız değil."
+      ]
+     }
+    ],
+    "odds": 3.08,
+    "date": "2026-11-29",
+    "p": 0.2267,
+    "ev": 0.7,
+    "score": 0.822
+   },
+   {
+    "legs": [
+     {
+      "id": 79,
+      "time": "",
+      "home": "Fenerbahce",
+      "away": "Erzurumspor",
+      "league": "Türkiye Süper Lig",
+      "sel": "2Y 1",
+      "mk": "2. Yarı Sonucu",
+      "o": 1.37,
+      "p": 0.561,
+      "base": 0.369,
+      "edge": 0.192,
+      "mtid": 9,
+      "line": 0.0,
+      "idx": 0,
+      "fam": "2Y",
+      "t": "g",
+      "src": "model",
+      "nid": 3336189,
+      "mbs": 1,
+      "why": [
+       "Model beklentisi: Fenerbahce 2.33, Erzurumspor 0.88 gol. Bu seçenek %56 olasılıkla gerçekleşiyor; ligin sıradan bir maçında benzer seçenek %37.",
+       "Form: Fenerbahce son 5 maçta 2G 1B 2M (12-6 gol); Erzurumspor son 5 maçta 2G 0B 3M (7-7 gol).",
+       "Hücum/savunma (son 10+ maç): Fenerbahce 2.6 atıyor, 0.8 yiyor; Erzurumspor 1.0 atıyor, 1.1 yiyor.",
+       "Yarı hesabı: ligde goller ilk yarıda ev sahibinde %45, deplasmanda %43 oranında atılıyor (geçmiş maçların yarı skorlarından)."
+      ]
+     },
+     {
+      "id": 74,
+      "time": "",
+      "home": "Halmstad",
+      "away": "Mjallby",
+      "league": "İsveç Allsvenskan",
+      "sel": "ÇŞ X-2",
+      "mk": "Çifte Şans",
+      "o": 2.12,
+      "p": 0.759,
+      "base": 0.559,
+      "edge": 0.2,
+      "mtid": 3,
+      "line": 0.0,
+      "idx": 2,
+      "fam": "ÇŞ",
+      "t": "g",
+      "src": "model",
+      "nid": 3337013,
+      "mbs": 2,
+      "why": [
+       "Model beklentisi: Halmstad 0.89, Mjallby 1.34 gol. Bu seçenek %76 olasılıkla gerçekleşiyor; ligin sıradan bir maçında benzer seçenek %56.",
+       "Form: Halmstad son 5 maçta 3G 0B 2M (7-7 gol); Mjallby son 5 maçta 1G 3B 1M (3-4 gol).",
+       "Hücum/savunma (son 10+ maç): Halmstad 1.0 atıyor, 1.7 yiyor; Mjallby 0.6 atıyor, 1.1 yiyor.",
+       "Son ikili maçlar: Mjallby 2-0 Halmstad, Mjallby 1-0 Halmstad, Halmstad 1-3 Mjallby."
+      ]
+     },
+     {
+      "id": 36,
+      "time": "",
+      "home": "Arezzo",
+      "away": "Pisa",
+      "league": "İtalya Serie B",
+      "sel": "Dep bir yarıyı kazanır",
+      "mk": "Deplasman Herhangi Bir Yarıyı Kazanır",
+      "o": 1.34,
+      "p": 0.62,
+      "base": 0.435,
+      "edge": 0.184,
+      "mtid": 585,
+      "line": 0.0,
+      "idx": 0,
+      "fam": "YARI",
+      "t": "g",
+      "src": "model",
+      "nid": 3336606,
+      "mbs": 1,
+      "why": [
+       "Model beklentisi: Arezzo 1.02, Pisa 1.55 gol. Bu seçenek %62 olasılıkla gerçekleşiyor; ligin sıradan bir maçında benzer seçenek %44.",
+       "Form: Arezzo son 5 maçta 0G 2B 3M (2-7 gol); Pisa son 5 maçta 1G 3B 1M (7-8 gol).",
+       "Gol temposu (son 10+ maç): Arezzo maçlarında ortalama 2.1, Pisa maçlarında 3.3 gol; 2.5 üst oranı %50 / %60, iki takım da gol atma oranı %40 / %70.",
+       "Yarı hesabı: ligde goller ilk yarıda ev sahibinde %45, deplasmanda %46 oranında atılıyor (geçmiş maçların yarı skorlarından)."
+      ]
+     }
+    ],
+    "odds": 3.89,
+    "date": "2026-11-29",
+    "p": 0.2638,
+    "ev": 1.03,
+    "score": 0.576
+   },
+   {
+    "legs": [
+     {
+      "id": 1,
+      "time": "",
+      "home": "Sturm Graz",
+      "away": "Tirol",
+      "league": "Avusturya Bundesliga",
+      "sel": "MS 1",
+      "mk": "Maç Sonucu",
+      "o": 1.42,
+      "p": 0.652,
+      "base": 0.425,
+      "edge": 0.226,
+      "mtid": 1,
+      "line": 0.0,
+      "idx": 0,
+      "fam": "MS",
+      "t": "g",
+      "src": "model",
+      "nid": 3336266,
+      "mbs": 2,
+      "why": [
+       "Model beklentisi: Sturm Graz 2.10, Tirol 0.87 gol. Bu seçenek %65 olasılıkla gerçekleşiyor; ligin sıradan bir maçında benzer seçenek %43.",
+       "Form: Sturm Graz son 5 maçta 1G 2B 2M (12-9 gol); Tirol son 5 maçta 1G 2B 2M (5-5 gol).",
+       "Hücum/savunma (son 10+ maç): Sturm Graz 1.8 atıyor, 1.7 yiyor; Tirol 1.3 atıyor, 1.2 yiyor.",
+       "Son ikili maçlar: Tirol 1-1 Sturm Graz, Tirol 1-0 Sturm Graz, Sturm Graz 1-3 Tirol."
+      ]
+     },
+     {
+      "id": 23,
+      "time": "",
+      "home": "Swansea",
+      "away": "Cardiff",
+      "league": "İngiltere Championship",
+      "sel": "2,5 Üst",
+      "mk": "Alt/Üst 2,5",
+      "o": 1.33,
+      "p": 0.64,
+      "base": 0.478,
+      "edge": 0.162,
+      "mtid": 12,
+      "line": 2.5,
+      "idx": 1,
+      "fam": "AÜ",
+      "t": "g",
+      "src": "model",
+      "nid": 3336928,
+      "mbs": 1,
+      "why": [
+       "Model beklentisi: Swansea 1.85, Cardiff 1.45 gol. Bu seçenek %64 olasılıkla gerçekleşiyor; ligin sıradan bir maçında benzer seçenek %48.",
+       "Form: Swansea son 5 maçta 1G 1B 3M (9-9 gol); Cardiff son 5 maçta 1G 1B 3M (9-16 gol).",
+       "Gol temposu (son 10+ maç): Swansea maçlarında ortalama 3.1, Cardiff maçlarında 4.3 gol; 2.5 üst oranı %80 / %90, iki takım da gol atma oranı %60 / %70.",
+       "Son ikili maçlar: Cardiff 3-0 Swansea, Swansea 1-1 Cardiff."
+      ]
+     },
+     {
+      "id": 42,
+      "time": "",
+      "home": "Nagoya Grampus",
+      "away": "Avispa Fukuoka",
+      "league": "Japonya J1 Lig",
+      "sel": "KG Yok",
+      "mk": "Karşılıklı Gol",
+      "o": 1.66,
+      "p": 0.568,
+      "base": 0.46,
+      "edge": 0.107,
+      "mtid": 38,
+      "line": 0.0,
+      "idx": 1,
+      "fam": "KG",
+      "t": "g",
+      "src": "model",
+      "nid": 3335930,
+      "mbs": 2,
+      "why": [
+       "Model beklentisi: Nagoya Grampus 1.25, Avispa Fukuoka 0.91 gol. Bu seçenek %57 olasılıkla gerçekleşiyor; ligin sıradan bir maçında benzer seçenek %46.",
+       "Form: Nagoya Grampus son 5 maçta 1G 2B 2M (4-7 gol); Avispa Fukuoka son 5 maçta 0G 1B 4M (3-10 gol).",
+       "Gol temposu (son 10+ maç): Nagoya Grampus maçlarında ortalama 2.3, Avispa Fukuoka maçlarında 2.4 gol; 2.5 üst oranı %40 / %60, iki takım da gol atma oranı %60 / %50.",
+       "Son ikili maçlar: Nagoya Grampus 1-0 Avispa Fukuoka, Avispa Fukuoka 1-1 Nagoya Grampus, Avispa Fukuoka 1-0 Nagoya Grampus."
+      ]
+     }
+    ],
+    "odds": 3.14,
+    "date": "2026-11-29",
+    "p": 0.2368,
+    "ev": 0.74,
+    "score": 0.396
+   },
+   {
+    "legs": [
+     {
+      "id": 40,
+      "time": "",
+      "home": "Kawasaki Frontale",
+      "away": "Gamba Osaka",
+      "league": "Japonya J1 Lig",
+      "sel": "Ev 1,5 Üst",
+      "mk": "Ev Sahibi 1,5 Gol Alt/Üst",
+      "o": 1.49,
+      "p": 0.616,
+      "base": 0.408,
+      "edge": 0.208,
+      "mtid": 20,
+      "line": 1.5,
+      "idx": 1,
+      "fam": "TAKIM",
+      "t": "g",
+      "src": "model",
+      "nid": 3335815,
+      "mbs": 2,
+      "why": [
+       "Model beklentisi: Kawasaki Frontale 2.08, Gamba Osaka 1.33 gol. Bu seçenek %62 olasılıkla gerçekleşiyor; ligin sıradan bir maçında benzer seçenek %41.",
+       "Form: Kawasaki Frontale son 5 maçta 3G 0B 2M (8-8 gol); Gamba Osaka son 5 maçta 1G 2B 2M (6-7 gol).",
+       "Gol temposu (son 10+ maç): Kawasaki Frontale maçlarında ortalama 3.5, Gamba Osaka maçlarında 2.4 gol; 2.5 üst oranı %80 / %40, iki takım da gol atma oranı %80 / %40.",
+       "Son ikili maçlar: Gamba Osaka 2-1 Kawasaki Frontale, Kawasaki Frontale 2-2 Gamba Osaka, Kawasaki Frontale 1-1 Gamba Osaka."
+      ]
+     },
+     {
+      "id": 52,
+      "time": "",
+      "home": "Brann",
+      "away": "Kristiansund",
+      "league": "Norveç Eliteserien",
+      "sel": "MS1 & 1,5 Üst",
+      "mk": "Maç Sonucu & 1,5 Alt/Üst",
+      "o": 1.53,
+      "p": 0.58,
+      "base": 0.395,
+      "edge": 0.185,
+      "mtid": 342,
+      "line": 1.5,
+      "idx": 3,
+      "fam": "MS&AÜ",
+      "t": "g",
+      "src": "model",
+      "nid": 3336848,
+      "mbs": 2,
+      "why": [
+       "Model beklentisi: Brann 2.36, Kristiansund 1.09 gol. Bu seçenek %58 olasılıkla gerçekleşiyor; ligin sıradan bir maçında benzer seçenek %39.",
+       "Form: Brann son 5 maçta 2G 1B 2M (12-13 gol); Kristiansund son 5 maçta 2G 2B 1M (10-10 gol).",
+       "Gol temposu (son 10+ maç): Brann maçlarında ortalama 3.5, Kristiansund maçlarında 4.3 gol; 2.5 üst oranı %70 / %80, iki takım da gol atma oranı %70 / %80.",
+       "Son ikili maçlar: Kristiansund 3-2 Brann, Kristiansund 2-2 Brann, Brann 4-2 Kristiansund."
+      ]
+     },
+     {
+      "id": 374,
+      "time": "14:00",
+      "home": "Cordoba",
+      "away": "Sevilla",
+      "league": "İspanya 3. Federasyon",
+      "sel": "HMS -1 · 2",
+      "mk": "Handikaplı MS (ev -1)",
+      "o": 1.55,
+      "p": 0.663,
+      "base": 0.56,
+      "edge": 0.103,
+      "mtid": 268,
+      "line": -1.0,
+      "idx": 2,
+      "fam": "HMS",
+      "t": "g",
+      "src": "blend",
+      "nid": 3337002,
+      "mbs": 3,
+      "why": [
+       "Model beklentisi: Cordoba 1.35, Sevilla 1.48 gol. Bu seçenek %66 olasılıkla gerçekleşiyor; ligin sıradan bir maçında benzer seçenek %56.",
+       "Form: Cordoba son 5 maçta 3G 2B 0M (13-5 gol); Sevilla son 5 maçta 1G 2B 2M (5-8 gol).",
+       "Hücum/savunma (son 10+ maç): Cordoba 2.1 atıyor, 1.3 yiyor; Sevilla 1.2 atıyor, 1.5 yiyor.",
+       "Avrupa kupası: takımlar farklı liglerde olduğu için olasılığın yarısı modelden, yarısı Nesine'nin kendi olasılığından geliyor; bu maçta karar oranlardan tam bağımsız değil."
+      ]
+     }
+    ],
+    "odds": 3.53,
+    "date": "2026-11-29",
+    "p": 0.2369,
+    "ev": 0.84,
+    "score": 0.296
+   },
+   {
+    "legs": [
+     {
+      "id": 74,
+      "time": "",
+      "home": "Halmstad",
+      "away": "Mjallby",
+      "league": "İsveç Allsvenskan",
+      "sel": "ÇŞ X-2",
+      "mk": "Çifte Şans",
+      "o": 2.12,
+      "p": 0.759,
+      "base": 0.559,
+      "edge": 0.2,
+      "mtid": 3,
+      "line": 0.0,
+      "idx": 2,
+      "fam": "ÇŞ",
+      "t": "g",
+      "src": "model",
+      "nid": 3337013,
+      "mbs": 2,
+      "why": [
+       "Model beklentisi: Halmstad 0.89, Mjallby 1.34 gol. Bu seçenek %76 olasılıkla gerçekleşiyor; ligin sıradan bir maçında benzer seçenek %56.",
+       "Form: Halmstad son 5 maçta 3G 0B 2M (7-7 gol); Mjallby son 5 maçta 1G 3B 1M (3-4 gol).",
+       "Hücum/savunma (son 10+ maç): Halmstad 1.0 atıyor, 1.7 yiyor; Mjallby 0.6 atıyor, 1.1 yiyor.",
+       "Son ikili maçlar: Mjallby 2-0 Halmstad, Mjallby 1-0 Halmstad, Halmstad 1-3 Mjallby."
+      ]
+     },
+     {
+      "id": 47,
+      "time": "",
+      "home": "Den Haag",
+      "away": "Utrecht",
+      "league": "Hollanda Eredivisie",
+      "sel": "Dep 1,5 Üst",
+      "mk": "Deplasman 1,5 Gol Alt/Üst",
+      "o": 1.77,
+      "p": 0.572,
+      "base": 0.426,
+      "edge": 0.146,
+      "mtid": 29,
+      "line": 1.5,
+      "idx": 1,
+      "fam": "TAKIM",
+      "t": "g",
+      "src": "model",
+      "nid": 3336660,
+      "mbs": 1,
+      "why": [
+       "Model beklentisi: Den Haag 1.58, Utrecht 1.92 gol. Bu seçenek %57 olasılıkla gerçekleşiyor; ligin sıradan bir maçında benzer seçenek %43.",
+       "Form: Den Haag son 5 maçta 2G 0B 3M (7-9 gol); Utrecht son 5 maçta 1G 1B 3M (9-12 gol).",
+       "Gol temposu (son 10+ maç): Den Haag maçlarında ortalama 3.3, Utrecht maçlarında 4.6 gol; 2.5 üst oranı %70 / %90, iki takım da gol atma oranı %70 / %90."
+      ]
+     },
+     {
+      "id": 42,
+      "time": "",
+      "home": "Nagoya Grampus",
+      "away": "Avispa Fukuoka",
+      "league": "Japonya J1 Lig",
+      "sel": "KG Yok",
+      "mk": "Karşılıklı Gol",
+      "o": 1.66,
+      "p": 0.568,
+      "base": 0.46,
+      "edge": 0.107,
+      "mtid": 38,
+      "line": 0.0,
+      "idx": 1,
+      "fam": "KG",
+      "t": "g",
+      "src": "model",
+      "nid": 3335930,
+      "mbs": 2,
+      "why": [
+       "Model beklentisi: Nagoya Grampus 1.25, Avispa Fukuoka 0.91 gol. Bu seçenek %57 olasılıkla gerçekleşiyor; ligin sıradan bir maçında benzer seçenek %46.",
+       "Form: Nagoya Grampus son 5 maçta 1G 2B 2M (4-7 gol); Avispa Fukuoka son 5 maçta 0G 1B 4M (3-10 gol).",
+       "Gol temposu (son 10+ maç): Nagoya Grampus maçlarında ortalama 2.3, Avispa Fukuoka maçlarında 2.4 gol; 2.5 üst oranı %40 / %60, iki takım da gol atma oranı %60 / %50.",
+       "Son ikili maçlar: Nagoya Grampus 1-0 Avispa Fukuoka, Avispa Fukuoka 1-1 Nagoya Grampus, Avispa Fukuoka 1-0 Nagoya Grampus."
+      ]
+     }
+    ],
+    "odds": 6.23,
+    "date": "2026-11-29",
+    "p": 0.2464,
+    "ev": 1.54,
+    "score": 0.246,
+    "surprise": true
+   }
+  ],
+  "mil_saved_on": "2026-11-29"
  }
 }
