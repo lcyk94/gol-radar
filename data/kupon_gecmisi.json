@@ -14517,5 +14517,165 @@
    }
   ],
   "mil_saved_on": "2026-11-30"
+ },
+ "2026-12-01": {
+  "list": [
+   {
+    "odds": 3.11,
+    "p": 0.2351,
+    "legs": [
+     {
+      "time": "",
+      "home": "Plymouth",
+      "away": "Bromley",
+      "league": "İngiltere League One",
+      "sel": "2Y 1",
+      "o": 1.52,
+      "p": 0.576,
+      "nid": 3347209,
+      "mk": "2. Yarı Sonucu",
+      "mtid": 9,
+      "line": 0.0,
+      "idx": 0,
+      "fam": "2Y",
+      "base": 0.359,
+      "edge": 0.217,
+      "why": [
+       "Model beklentisi: Plymouth 2.54, Bromley 1.03 gol. Bu seçenek %58 olasılıkla gerçekleşiyor; ligin sıradan bir maçında benzer seçenek %36.",
+       "Form: Plymouth son 5 maçta 1G 1B 3M (3-10 gol); Bromley son 5 maçta 1G 2B 2M (6-9 gol).",
+       "Hücum/savunma (son 10+ maç): Plymouth 1.1 atıyor, 1.6 yiyor; Bromley 1.1 atıyor, 1.9 yiyor.",
+       "Yarı hesabı: ligde goller ilk yarıda ev sahibinde %44, deplasmanda %43 oranında atılıyor (geçmiş maçların yarı skorlarından)."
+      ]
+     },
+     {
+      "time": "20:00",
+      "home": "Stuttgart",
+      "away": "Dresden",
+      "league": "Almanya Kupası",
+      "sel": "Ev iki yarıda da gol atar",
+      "o": 1.41,
+      "p": 0.629,
+      "nid": 3368277,
+      "mk": "Ev Sahibi İki Yarıda da Gol",
+      "mtid": 295,
+      "line": 0.0,
+      "idx": 0,
+      "fam": "YARI",
+      "base": 0.276,
+      "edge": 0.353,
+      "why": [
+       "Model beklentisi: Stuttgart 3.18, Dresden 0.99 gol. Bu seçenek %63 olasılıkla gerçekleşiyor; ligin sıradan bir maçında benzer seçenek %28.",
+       "Form: Stuttgart son 5 maçta 2G 1B 2M (7-6 gol); Dresden son 5 maçta 2G 1B 2M (8-7 gol).",
+       "Gol temposu (son 10+ maç): Stuttgart maçlarında ortalama 3.0, Dresden maçlarında 3.5 gol; 2.5 üst oranı %50 / %80, iki takım da gol atma oranı %50 / %70.",
+       "Yarı hesabı: ligde goller ilk yarıda ev sahibinde %45, deplasmanda %44 oranında atılıyor (geçmiş maçların yarı skorlarından).",
+       "Avrupa kupası: takımlar farklı liglerde olduğu için olasılığın yarısı modelden, yarısı Nesine'nin kendi olasılığından geliyor; bu maçta karar oranlardan tam bağımsız değil."
+      ]
+     },
+     {
+      "time": "22:45",
+      "home": "Bayern Munich",
+      "away": "Hertha",
+      "league": "Almanya Kupası",
+      "sel": "3,5 Üst",
+      "o": 1.45,
+      "p": 0.648,
+      "nid": 3368281,
+      "mk": "Alt/Üst 3,5",
+      "mtid": 13,
+      "line": 3.5,
+      "idx": 1,
+      "fam": "AÜ",
+      "base": 0.281,
+      "edge": 0.367,
+      "why": [
+       "Model beklentisi: Bayern Munich 3.46, Hertha 0.99 gol. Bu seçenek %65 olasılıkla gerçekleşiyor; ligin sıradan bir maçında benzer seçenek %28.",
+       "Form: Bayern Munich son 5 maçta 3G 2B 0M (14-6 gol); Hertha son 5 maçta 4G 1B 0M (10-1 gol).",
+       "Gol temposu (son 10+ maç): Bayern Munich maçlarında ortalama 4.0, Hertha maçlarında 3.2 gol; 2.5 üst oranı %80 / %80, iki takım da gol atma oranı %80 / %60.",
+       "Avrupa kupası: takımlar farklı liglerde olduğu için olasılığın yarısı modelden, yarısı Nesine'nin kendi olasılığından geliyor; bu maçta karar oranlardan tam bağımsız değil."
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "2026-12-02": {
+  "list": [
+   {
+    "odds": 3.12,
+    "p": 0.2099,
+    "legs": [
+     {
+      "time": "",
+      "home": "Leverkusen",
+      "away": "RB Leipzig",
+      "league": "Almanya Bundesliga",
+      "sel": "3,5 Üst",
+      "o": 1.57,
+      "p": 0.567,
+      "nid": 3368283,
+      "mk": "Alt/Üst 3,5",
+      "mtid": 13,
+      "line": 3.5,
+      "idx": 1,
+      "fam": "AÜ",
+      "base": 0.4,
+      "edge": 0.167,
+      "why": [
+       "Model beklentisi: Leverkusen 2.23, RB Leipzig 1.77 gol. Bu seçenek %57 olasılıkla gerçekleşiyor; ligin sıradan bir maçında benzer seçenek %40.",
+       "Form: Leverkusen son 5 maçta 3G 0B 2M (10-9 gol); RB Leipzig son 5 maçta 4G 0B 1M (17-9 gol).",
+       "Gol temposu (son 10+ maç): Leverkusen maçlarında ortalama 4.1, RB Leipzig maçlarında 4.6 gol; 2.5 üst oranı %90 / %80, iki takım da gol atma oranı %60 / %40.",
+       "Son ikili maçlar: Leverkusen 2-0 RB Leipzig, Leverkusen 4-1 RB Leipzig, RB Leipzig 1-3 Leverkusen."
+      ]
+     },
+     {
+      "time": "",
+      "home": "Brentford",
+      "away": "Arsenal",
+      "league": "İngiltere Premier Lig",
+      "sel": "Ev hiçbir yarıyı kazanamaz",
+      "o": 1.44,
+      "p": 0.597,
+      "nid": 3348335,
+      "mk": "Ev Sahibi Herhangi Bir Yarıyı Kazanır",
+      "mtid": 584,
+      "line": 0.0,
+      "idx": 1,
+      "fam": "YARI",
+      "base": 0.43,
+      "edge": 0.167,
+      "why": [
+       "Model beklentisi: Brentford 1.03, Arsenal 1.49 gol. Bu seçenek %60 olasılıkla gerçekleşiyor; ligin sıradan bir maçında benzer seçenek %43.",
+       "Form: Brentford son 5 maçta 2G 1B 2M (8-5 gol); Arsenal son 5 maçta 4G 1B 0M (7-2 gol).",
+       "Gol temposu (son 10+ maç): Brentford maçlarında ortalama 2.8, Arsenal maçlarında 2.1 gol; 2.5 üst oranı %50 / %40, iki takım da gol atma oranı %60 / %30.",
+       "Son ikili maçlar: Brentford 1-1 Arsenal, Arsenal 2-0 Brentford, Arsenal 1-1 Brentford.",
+       "Yarı hesabı: ligde goller ilk yarıda ev sahibinde %47, deplasmanda %41 oranında atılıyor (geçmiş maçların yarı skorlarından)."
+      ]
+     },
+     {
+      "time": "20:00",
+      "home": "Kaiserslautern",
+      "away": "Freiburg",
+      "league": "Almanya Kupası",
+      "sel": "MS 2",
+      "o": 1.38,
+      "p": 0.62,
+      "nid": 3368280,
+      "mk": "Maç Sonucu",
+      "mtid": 1,
+      "line": 0.0,
+      "idx": 2,
+      "fam": "MS",
+      "base": 0.29,
+      "edge": 0.33,
+      "why": [
+       "Model beklentisi: Kaiserslautern 1.06, Freiburg 2.16 gol. Bu seçenek %62 olasılıkla gerçekleşiyor; ligin sıradan bir maçında benzer seçenek %29.",
+       "Form: Kaiserslautern son 5 maçta 3G 1B 1M (6-5 gol); Freiburg son 5 maçta 3G 0B 2M (7-6 gol).",
+       "Hücum/savunma (son 10+ maç): Kaiserslautern 1.2 atıyor, 0.9 yiyor; Freiburg 2.1 atıyor, 1.0 yiyor.",
+       "Avrupa kupası: takımlar farklı liglerde olduğu için olasılığın yarısı modelden, yarısı Nesine'nin kendi olasılığından geliyor; bu maçta karar oranlardan tam bağımsız değil."
+      ]
+     }
+    ]
+   }
+  ]
  }
 }
