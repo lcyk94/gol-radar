@@ -14522,7 +14522,7 @@
   "list": [
    {
     "odds": 3.11,
-    "p": 0.2351,
+    "p": 0.2346,
     "legs": [
      {
       "time": "",
@@ -14531,7 +14531,7 @@
       "league": "İngiltere League One",
       "sel": "2Y 1",
       "o": 1.52,
-      "p": 0.576,
+      "p": 0.587,
       "nid": 3347209,
       "mk": "2. Yarı Sonucu",
       "mtid": 9,
@@ -14539,11 +14539,11 @@
       "idx": 0,
       "fam": "2Y",
       "base": 0.359,
-      "edge": 0.217,
+      "edge": 0.228,
       "why": [
-       "Model beklentisi: Plymouth 2.54, Bromley 1.03 gol. Bu seçenek %58 olasılıkla gerçekleşiyor; ligin sıradan bir maçında benzer seçenek %36.",
-       "Form: Plymouth son 5 maçta 1G 1B 3M (3-10 gol); Bromley son 5 maçta 1G 2B 2M (6-9 gol).",
-       "Hücum/savunma (son 10+ maç): Plymouth 1.1 atıyor, 1.6 yiyor; Bromley 1.1 atıyor, 1.9 yiyor.",
+       "Model beklentisi: Plymouth 2.56, Bromley 0.99 gol. Bu seçenek %59 olasılıkla gerçekleşiyor; ligin sıradan bir maçında benzer seçenek %36.",
+       "Form: Plymouth son 5 maçta 1G 2B 2M (4-8 gol); Bromley son 5 maçta 1G 1B 3M (5-11 gol).",
+       "Hücum/savunma (son 10+ maç): Plymouth 0.8 atıyor, 1.5 yiyor; Bromley 0.9 atıyor, 2.0 yiyor.",
        "Yarı hesabı: ligde goller ilk yarıda ev sahibinde %44, deplasmanda %43 oranında atılıyor (geçmiş maçların yarı skorlarından)."
       ]
      },
@@ -14553,8 +14553,8 @@
       "away": "Dresden",
       "league": "Almanya Kupası",
       "sel": "Ev iki yarıda da gol atar",
-      "o": 1.41,
-      "p": 0.629,
+      "o": 1.39,
+      "p": 0.632,
       "nid": 3368277,
       "mk": "Ev Sahibi İki Yarıda da Gol",
       "mtid": 295,
@@ -14562,11 +14562,11 @@
       "idx": 0,
       "fam": "YARI",
       "base": 0.276,
-      "edge": 0.353,
+      "edge": 0.356,
       "why": [
-       "Model beklentisi: Stuttgart 3.18, Dresden 0.99 gol. Bu seçenek %63 olasılıkla gerçekleşiyor; ligin sıradan bir maçında benzer seçenek %28.",
-       "Form: Stuttgart son 5 maçta 2G 1B 2M (7-6 gol); Dresden son 5 maçta 2G 1B 2M (8-7 gol).",
-       "Gol temposu (son 10+ maç): Stuttgart maçlarında ortalama 3.0, Dresden maçlarında 3.5 gol; 2.5 üst oranı %50 / %80, iki takım da gol atma oranı %50 / %70.",
+       "Model beklentisi: Stuttgart 3.21, Dresden 0.97 gol. Bu seçenek %63 olasılıkla gerçekleşiyor; ligin sıradan bir maçında benzer seçenek %28.",
+       "Form: Stuttgart son 5 maçta 2G 2B 1M (9-7 gol); Dresden son 5 maçta 2G 1B 2M (8-8 gol).",
+       "Gol temposu (son 10+ maç): Stuttgart maçlarında ortalama 2.8, Dresden maçlarında 3.0 gol; 2.5 üst oranı %50 / %80, iki takım da gol atma oranı %50 / %70.",
        "Yarı hesabı: ligde goller ilk yarıda ev sahibinde %45, deplasmanda %44 oranında atılıyor (geçmiş maçların yarı skorlarından).",
        "Avrupa kupası: takımlar farklı liglerde olduğu için olasılığın yarısı modelden, yarısı Nesine'nin kendi olasılığından geliyor; bu maçta karar oranlardan tam bağımsız değil."
       ]
@@ -14577,8 +14577,8 @@
       "away": "Hertha",
       "league": "Almanya Kupası",
       "sel": "3,5 Üst",
-      "o": 1.45,
-      "p": 0.648,
+      "o": 1.47,
+      "p": 0.632,
       "nid": 3368281,
       "mk": "Alt/Üst 3,5",
       "mtid": 13,
@@ -14586,69 +14586,384 @@
       "idx": 1,
       "fam": "AÜ",
       "base": 0.281,
-      "edge": 0.367,
+      "edge": 0.351,
       "why": [
-       "Model beklentisi: Bayern Munich 3.46, Hertha 0.99 gol. Bu seçenek %65 olasılıkla gerçekleşiyor; ligin sıradan bir maçında benzer seçenek %28.",
-       "Form: Bayern Munich son 5 maçta 3G 2B 0M (14-6 gol); Hertha son 5 maçta 4G 1B 0M (10-1 gol).",
-       "Gol temposu (son 10+ maç): Bayern Munich maçlarında ortalama 4.0, Hertha maçlarında 3.2 gol; 2.5 üst oranı %80 / %80, iki takım da gol atma oranı %80 / %60.",
+       "Model beklentisi: Bayern Munich 3.40, Hertha 0.96 gol. Bu seçenek %63 olasılıkla gerçekleşiyor; ligin sıradan bir maçında benzer seçenek %28.",
+       "Form: Bayern Munich son 5 maçta 2G 3B 0M (8-5 gol); Hertha son 5 maçta 5G 0B 0M (14-1 gol).",
+       "Gol temposu (son 10+ maç): Bayern Munich maçlarında ortalama 3.4, Hertha maçlarında 2.8 gol; 2.5 üst oranı %70 / %80, iki takım da gol atma oranı %70 / %50.",
        "Avrupa kupası: takımlar farklı liglerde olduğu için olasılığın yarısı modelden, yarısı Nesine'nin kendi olasılığından geliyor; bu maçta karar oranlardan tam bağımsız değil."
       ]
      }
     ]
-   }
-  ]
- },
- "2026-12-02": {
-  "list": [
+   },
    {
-    "odds": 3.12,
-    "p": 0.2099,
+    "odds": 3.31,
+    "p": 0.2125,
     "legs": [
      {
       "time": "",
-      "home": "Leverkusen",
-      "away": "RB Leipzig",
-      "league": "Almanya Bundesliga",
+      "home": "Cheltenham",
+      "away": "Rochdale",
+      "league": "İngiltere League Two",
+      "sel": "2,5 Üst",
+      "o": 1.5,
+      "p": 0.585,
+      "nid": 3347323,
+      "mk": "Alt/Üst 2,5",
+      "mtid": 12,
+      "line": 2.5,
+      "idx": 1,
+      "fam": "AÜ",
+      "base": 0.472,
+      "edge": 0.113,
+      "why": [
+       "Model beklentisi: Cheltenham 1.70, Rochdale 1.33 gol. Bu seçenek %58 olasılıkla gerçekleşiyor; ligin sıradan bir maçında benzer seçenek %47.",
+       "Form: Cheltenham son 5 maçta 2G 0B 3M (5-8 gol); Rochdale son 5 maçta 1G 0B 4M (6-14 gol).",
+       "Gol temposu (son 10+ maç): Cheltenham maçlarında ortalama 3.1, Rochdale maçlarında 3.5 gol; 2.5 üst oranı %60 / %70, iki takım da gol atma oranı %50 / %70."
+      ]
+     },
+     {
+      "time": "",
+      "home": "Notts County",
+      "away": "AFC Wimbledon",
+      "league": "İngiltere League One",
+      "sel": "KG Yok",
+      "o": 1.6,
+      "p": 0.569,
+      "nid": 3347566,
+      "mk": "Karşılıklı Gol",
+      "mtid": 38,
+      "line": 0.0,
+      "idx": 1,
+      "fam": "KG",
+      "base": 0.461,
+      "edge": 0.108,
+      "why": [
+       "Model beklentisi: Notts County 1.43, AFC Wimbledon 0.81 gol. Bu seçenek %57 olasılıkla gerçekleşiyor; ligin sıradan bir maçında benzer seçenek %46.",
+       "Form: Notts County son 5 maçta 2G 2B 1M (5-2 gol); AFC Wimbledon son 5 maçta 2G 1B 2M (6-7 gol).",
+       "Gol temposu (son 10+ maç): Notts County maçlarında ortalama 1.7, AFC Wimbledon maçlarında 2.6 gol; 2.5 üst oranı %10 / %50, iki takım da gol atma oranı %30 / %50.",
+       "Son ikili maçlar: AFC Wimbledon 2-0 Notts County, Notts County 1-0 AFC Wimbledon."
+      ]
+     },
+     {
+      "time": "22:45",
+      "home": "M'gladbach",
+      "away": "Darmstadt",
+      "league": "Almanya Kupası",
+      "sel": "MS1 & 1,5 Üst",
+      "o": 1.38,
+      "p": 0.638,
+      "nid": 3368279,
+      "mk": "Maç Sonucu & 1,5 Alt/Üst",
+      "mtid": 342,
+      "line": 1.5,
+      "idx": 3,
+      "fam": "MS&AÜ",
+      "base": 0.344,
+      "edge": 0.294,
+      "why": [
+       "Model beklentisi: M'gladbach 2.59, Darmstadt 1.04 gol. Bu seçenek %64 olasılıkla gerçekleşiyor; ligin sıradan bir maçında benzer seçenek %34.",
+       "Form: M'gladbach son 5 maçta 1G 2B 2M (7-9 gol); Darmstadt son 5 maçta 1G 2B 2M (4-6 gol).",
+       "Gol temposu (son 10+ maç): M'gladbach maçlarında ortalama 4.1, Darmstadt maçlarında 3.0 gol; 2.5 üst oranı %80 / %60, iki takım da gol atma oranı %70 / %50.",
+       "Avrupa kupası: takımlar farklı liglerde olduğu için olasılığın yarısı modelden, yarısı Nesine'nin kendi olasılığından geliyor; bu maçta karar oranlardan tam bağımsız değil."
+      ]
+     }
+    ]
+   },
+   {
+    "odds": 2.01,
+    "p": 0.4362,
+    "p_model": 0.435,
+    "mil": true,
+    "legs": [
+     {
+      "time": "",
+      "home": "Plymouth",
+      "away": "Bromley",
+      "league": "İngiltere League One",
+      "sel": "2,5 Üst",
+      "o": 1.37,
+      "p": 0.688,
+      "nid": 3347209,
+      "mk": "Alt/Üst 2,5",
+      "mtid": 12,
+      "line": 2.5,
+      "idx": 1,
+      "fam": "AÜ",
+      "base": 0.49,
+      "edge": 0.197,
+      "why": [
+       "Model beklentisi: Plymouth 2.56, Bromley 0.99 gol. Bu seçenek %69 olasılıkla gerçekleşiyor; ligin sıradan bir maçında benzer seçenek %49.",
+       "Form: Plymouth son 5 maçta 1G 2B 2M (4-8 gol); Bromley son 5 maçta 1G 1B 3M (5-11 gol).",
+       "Gol temposu (son 10+ maç): Plymouth maçlarında ortalama 2.3, Bromley maçlarında 2.9 gol; 2.5 üst oranı %40 / %60, iki takım da gol atma oranı %30 / %60."
+      ],
+      "pm": 0.686,
+      "pb": 0.687
+     },
+     {
+      "time": "22:45",
+      "home": "Bayern Munich",
+      "away": "Hertha",
+      "league": "Almanya Kupası",
       "sel": "3,5 Üst",
-      "o": 1.57,
-      "p": 0.567,
-      "nid": 3368283,
+      "o": 1.47,
+      "p": 0.632,
+      "nid": 3368281,
       "mk": "Alt/Üst 3,5",
       "mtid": 13,
       "line": 3.5,
       "idx": 1,
       "fam": "AÜ",
-      "base": 0.4,
-      "edge": 0.167,
+      "base": 0.281,
+      "edge": 0.351,
       "why": [
-       "Model beklentisi: Leverkusen 2.23, RB Leipzig 1.77 gol. Bu seçenek %57 olasılıkla gerçekleşiyor; ligin sıradan bir maçında benzer seçenek %40.",
-       "Form: Leverkusen son 5 maçta 3G 0B 2M (10-9 gol); RB Leipzig son 5 maçta 4G 0B 1M (17-9 gol).",
-       "Gol temposu (son 10+ maç): Leverkusen maçlarında ortalama 4.1, RB Leipzig maçlarında 4.6 gol; 2.5 üst oranı %90 / %80, iki takım da gol atma oranı %60 / %40.",
-       "Son ikili maçlar: Leverkusen 2-0 RB Leipzig, Leverkusen 4-1 RB Leipzig, RB Leipzig 1-3 Leverkusen."
+       "Model beklentisi: Bayern Munich 3.40, Hertha 0.96 gol. Bu seçenek %63 olasılıkla gerçekleşiyor; ligin sıradan bir maçında benzer seçenek %28.",
+       "Form: Bayern Munich son 5 maçta 2G 3B 0M (8-5 gol); Hertha son 5 maçta 5G 0B 0M (14-1 gol).",
+       "Gol temposu (son 10+ maç): Bayern Munich maçlarında ortalama 3.4, Hertha maçlarında 2.8 gol; 2.5 üst oranı %70 / %80, iki takım da gol atma oranı %70 / %50.",
+       "Avrupa kupası: takımlar farklı liglerde olduğu için olasılığın yarısı modelden, yarısı Nesine'nin kendi olasılığından geliyor; bu maçta karar oranlardan tam bağımsız değil."
+      ],
+      "pm": 0.639,
+      "pb": 0.635
+     }
+    ]
+   }
+  ],
+  "saved_on": "2026-12-01",
+  "full": [
+   {
+    "legs": [
+     {
+      "id": 1,
+      "time": "",
+      "home": "Plymouth",
+      "away": "Bromley",
+      "league": "İngiltere League One",
+      "sel": "2Y 1",
+      "mk": "2. Yarı Sonucu",
+      "o": 1.52,
+      "p": 0.587,
+      "base": 0.359,
+      "edge": 0.228,
+      "mtid": 9,
+      "line": 0.0,
+      "idx": 0,
+      "fam": "2Y",
+      "t": "g",
+      "src": "model",
+      "nid": 3347209,
+      "mbs": 2,
+      "why": [
+       "Model beklentisi: Plymouth 2.56, Bromley 0.99 gol. Bu seçenek %59 olasılıkla gerçekleşiyor; ligin sıradan bir maçında benzer seçenek %36.",
+       "Form: Plymouth son 5 maçta 1G 2B 2M (4-8 gol); Bromley son 5 maçta 1G 1B 3M (5-11 gol).",
+       "Hücum/savunma (son 10+ maç): Plymouth 0.8 atıyor, 1.5 yiyor; Bromley 0.9 atıyor, 2.0 yiyor.",
+       "Yarı hesabı: ligde goller ilk yarıda ev sahibinde %44, deplasmanda %43 oranında atılıyor (geçmiş maçların yarı skorlarından)."
       ]
      },
+     {
+      "id": 185,
+      "time": "20:00",
+      "home": "Stuttgart",
+      "away": "Dresden",
+      "league": "Almanya Kupası",
+      "sel": "Ev iki yarıda da gol atar",
+      "mk": "Ev Sahibi İki Yarıda da Gol",
+      "o": 1.39,
+      "p": 0.632,
+      "base": 0.276,
+      "edge": 0.356,
+      "mtid": 295,
+      "line": 0.0,
+      "idx": 0,
+      "fam": "YARI",
+      "t": "g",
+      "src": "blend",
+      "nid": 3368277,
+      "mbs": 1,
+      "why": [
+       "Model beklentisi: Stuttgart 3.21, Dresden 0.97 gol. Bu seçenek %63 olasılıkla gerçekleşiyor; ligin sıradan bir maçında benzer seçenek %28.",
+       "Form: Stuttgart son 5 maçta 2G 2B 1M (9-7 gol); Dresden son 5 maçta 2G 1B 2M (8-8 gol).",
+       "Gol temposu (son 10+ maç): Stuttgart maçlarında ortalama 2.8, Dresden maçlarında 3.0 gol; 2.5 üst oranı %50 / %80, iki takım da gol atma oranı %50 / %70.",
+       "Yarı hesabı: ligde goller ilk yarıda ev sahibinde %45, deplasmanda %44 oranında atılıyor (geçmiş maçların yarı skorlarından).",
+       "Avrupa kupası: takımlar farklı liglerde olduğu için olasılığın yarısı modelden, yarısı Nesine'nin kendi olasılığından geliyor; bu maçta karar oranlardan tam bağımsız değil."
+      ]
+     },
+     {
+      "id": 189,
+      "time": "22:45",
+      "home": "Bayern Munich",
+      "away": "Hertha",
+      "league": "Almanya Kupası",
+      "sel": "3,5 Üst",
+      "mk": "Alt/Üst 3,5",
+      "o": 1.47,
+      "p": 0.632,
+      "base": 0.281,
+      "edge": 0.351,
+      "mtid": 13,
+      "line": 3.5,
+      "idx": 1,
+      "fam": "AÜ",
+      "t": "g",
+      "src": "blend",
+      "nid": 3368281,
+      "mbs": 1,
+      "why": [
+       "Model beklentisi: Bayern Munich 3.40, Hertha 0.96 gol. Bu seçenek %63 olasılıkla gerçekleşiyor; ligin sıradan bir maçında benzer seçenek %28.",
+       "Form: Bayern Munich son 5 maçta 2G 3B 0M (8-5 gol); Hertha son 5 maçta 5G 0B 0M (14-1 gol).",
+       "Gol temposu (son 10+ maç): Bayern Munich maçlarında ortalama 3.4, Hertha maçlarında 2.8 gol; 2.5 üst oranı %70 / %80, iki takım da gol atma oranı %70 / %50.",
+       "Avrupa kupası: takımlar farklı liglerde olduğu için olasılığın yarısı modelden, yarısı Nesine'nin kendi olasılığından geliyor; bu maçta karar oranlardan tam bağımsız değil."
+      ]
+     }
+    ],
+    "odds": 3.11,
+    "date": "2026-12-01",
+    "p": 0.2346,
+    "ev": 0.73,
+    "score": 0.935
+   },
+   {
+    "legs": [
+     {
+      "id": 16,
+      "time": "",
+      "home": "Cheltenham",
+      "away": "Rochdale",
+      "league": "İngiltere League Two",
+      "sel": "2,5 Üst",
+      "mk": "Alt/Üst 2,5",
+      "o": 1.5,
+      "p": 0.585,
+      "base": 0.472,
+      "edge": 0.113,
+      "mtid": 12,
+      "line": 2.5,
+      "idx": 1,
+      "fam": "AÜ",
+      "t": "g",
+      "src": "model",
+      "nid": 3347323,
+      "mbs": 2,
+      "why": [
+       "Model beklentisi: Cheltenham 1.70, Rochdale 1.33 gol. Bu seçenek %58 olasılıkla gerçekleşiyor; ligin sıradan bir maçında benzer seçenek %47.",
+       "Form: Cheltenham son 5 maçta 2G 0B 3M (5-8 gol); Rochdale son 5 maçta 1G 0B 4M (6-14 gol).",
+       "Gol temposu (son 10+ maç): Cheltenham maçlarında ortalama 3.1, Rochdale maçlarında 3.5 gol; 2.5 üst oranı %60 / %70, iki takım da gol atma oranı %50 / %70."
+      ]
+     },
+     {
+      "id": 7,
+      "time": "",
+      "home": "Notts County",
+      "away": "AFC Wimbledon",
+      "league": "İngiltere League One",
+      "sel": "KG Yok",
+      "mk": "Karşılıklı Gol",
+      "o": 1.6,
+      "p": 0.569,
+      "base": 0.461,
+      "edge": 0.108,
+      "mtid": 38,
+      "line": 0.0,
+      "idx": 1,
+      "fam": "KG",
+      "t": "g",
+      "src": "model",
+      "nid": 3347566,
+      "mbs": 2,
+      "why": [
+       "Model beklentisi: Notts County 1.43, AFC Wimbledon 0.81 gol. Bu seçenek %57 olasılıkla gerçekleşiyor; ligin sıradan bir maçında benzer seçenek %46.",
+       "Form: Notts County son 5 maçta 2G 2B 1M (5-2 gol); AFC Wimbledon son 5 maçta 2G 1B 2M (6-7 gol).",
+       "Gol temposu (son 10+ maç): Notts County maçlarında ortalama 1.7, AFC Wimbledon maçlarında 2.6 gol; 2.5 üst oranı %10 / %50, iki takım da gol atma oranı %30 / %50.",
+       "Son ikili maçlar: AFC Wimbledon 2-0 Notts County, Notts County 1-0 AFC Wimbledon."
+      ]
+     },
+     {
+      "id": 187,
+      "time": "22:45",
+      "home": "M'gladbach",
+      "away": "Darmstadt",
+      "league": "Almanya Kupası",
+      "sel": "MS1 & 1,5 Üst",
+      "mk": "Maç Sonucu & 1,5 Alt/Üst",
+      "o": 1.38,
+      "p": 0.638,
+      "base": 0.344,
+      "edge": 0.294,
+      "mtid": 342,
+      "line": 1.5,
+      "idx": 3,
+      "fam": "MS&AÜ",
+      "t": "g",
+      "src": "blend",
+      "nid": 3368279,
+      "mbs": 1,
+      "why": [
+       "Model beklentisi: M'gladbach 2.59, Darmstadt 1.04 gol. Bu seçenek %64 olasılıkla gerçekleşiyor; ligin sıradan bir maçında benzer seçenek %34.",
+       "Form: M'gladbach son 5 maçta 1G 2B 2M (7-9 gol); Darmstadt son 5 maçta 1G 2B 2M (4-6 gol).",
+       "Gol temposu (son 10+ maç): M'gladbach maçlarında ortalama 4.1, Darmstadt maçlarında 3.0 gol; 2.5 üst oranı %80 / %60, iki takım da gol atma oranı %70 / %50.",
+       "Avrupa kupası: takımlar farklı liglerde olduğu için olasılığın yarısı modelden, yarısı Nesine'nin kendi olasılığından geliyor; bu maçta karar oranlardan tam bağımsız değil."
+      ]
+     }
+    ],
+    "odds": 3.31,
+    "date": "2026-12-01",
+    "p": 0.2125,
+    "ev": 0.7,
+    "score": 0.415
+   }
+  ],
+  "mil_saved_on": "2026-12-01"
+ },
+ "2026-12-02": {
+  "list": [
+   {
+    "odds": 3.0,
+    "p": 0.2187,
+    "legs": [
      {
       "time": "",
       "home": "Brentford",
       "away": "Arsenal",
       "league": "İngiltere Premier Lig",
       "sel": "Ev hiçbir yarıyı kazanamaz",
-      "o": 1.44,
-      "p": 0.597,
+      "o": 1.45,
+      "p": 0.589,
       "nid": 3348335,
       "mk": "Ev Sahibi Herhangi Bir Yarıyı Kazanır",
       "mtid": 584,
       "line": 0.0,
       "idx": 1,
       "fam": "YARI",
-      "base": 0.43,
-      "edge": 0.167,
+      "base": 0.432,
+      "edge": 0.157,
       "why": [
-       "Model beklentisi: Brentford 1.03, Arsenal 1.49 gol. Bu seçenek %60 olasılıkla gerçekleşiyor; ligin sıradan bir maçında benzer seçenek %43.",
-       "Form: Brentford son 5 maçta 2G 1B 2M (8-5 gol); Arsenal son 5 maçta 4G 1B 0M (7-2 gol).",
-       "Gol temposu (son 10+ maç): Brentford maçlarında ortalama 2.8, Arsenal maçlarında 2.1 gol; 2.5 üst oranı %50 / %40, iki takım da gol atma oranı %60 / %30.",
+       "Model beklentisi: Brentford 1.06, Arsenal 1.50 gol. Bu seçenek %59 olasılıkla gerçekleşiyor; ligin sıradan bir maçında benzer seçenek %43.",
+       "Form: Brentford son 5 maçta 3G 1B 1M (11-3 gol); Arsenal son 5 maçta 3G 2B 0M (8-4 gol).",
+       "Gol temposu (son 10+ maç): Brentford maçlarında ortalama 3.0, Arsenal maçlarında 2.4 gol; 2.5 üst oranı %60 / %50, iki takım da gol atma oranı %50 / %40.",
        "Son ikili maçlar: Brentford 1-1 Arsenal, Arsenal 2-0 Brentford, Arsenal 1-1 Brentford.",
-       "Yarı hesabı: ligde goller ilk yarıda ev sahibinde %47, deplasmanda %41 oranında atılıyor (geçmiş maçların yarı skorlarından)."
+       "Yarı hesabı: ligde goller ilk yarıda ev sahibinde %48, deplasmanda %41 oranında atılıyor (geçmiş maçların yarı skorlarından)."
+      ]
+     },
+     {
+      "time": "",
+      "home": "AEK",
+      "away": "Asteras Tripolis",
+      "league": "Yunanistan Super League",
+      "sel": "KG Yok",
+      "o": 1.5,
+      "p": 0.597,
+      "nid": 3348563,
+      "mk": "Karşılıklı Gol",
+      "mtid": 38,
+      "line": 0.0,
+      "idx": 1,
+      "fam": "KG",
+      "base": 0.481,
+      "edge": 0.116,
+      "why": [
+       "Model beklentisi: AEK 1.91, Asteras Tripolis 0.63 gol. Bu seçenek %60 olasılıkla gerçekleşiyor; ligin sıradan bir maçında benzer seçenek %48.",
+       "Form: AEK son 5 maçta 4G 0B 1M (11-5 gol); Asteras Tripolis son 5 maçta 0G 3B 2M (2-4 gol).",
+       "Gol temposu (son 10+ maç): AEK maçlarında ortalama 3.1, Asteras Tripolis maçlarında 2.3 gol; 2.5 üst oranı %60 / %40, iki takım da gol atma oranı %50 / %60.",
+       "Son ikili maçlar: Asteras Tripolis 1-1 AEK, Asteras Tripolis 0-1 AEK, AEK 1-0 Asteras Tripolis."
       ]
      },
      {
@@ -14658,7 +14973,7 @@
       "league": "Almanya Kupası",
       "sel": "MS 2",
       "o": 1.38,
-      "p": 0.62,
+      "p": 0.623,
       "nid": 3368280,
       "mk": "Maç Sonucu",
       "mtid": 1,
@@ -14666,12 +14981,87 @@
       "idx": 2,
       "fam": "MS",
       "base": 0.29,
-      "edge": 0.33,
+      "edge": 0.333,
       "why": [
-       "Model beklentisi: Kaiserslautern 1.06, Freiburg 2.16 gol. Bu seçenek %62 olasılıkla gerçekleşiyor; ligin sıradan bir maçında benzer seçenek %29.",
-       "Form: Kaiserslautern son 5 maçta 3G 1B 1M (6-5 gol); Freiburg son 5 maçta 3G 0B 2M (7-6 gol).",
-       "Hücum/savunma (son 10+ maç): Kaiserslautern 1.2 atıyor, 0.9 yiyor; Freiburg 2.1 atıyor, 1.0 yiyor.",
+       "Model beklentisi: Kaiserslautern 1.05, Freiburg 2.17 gol. Bu seçenek %62 olasılıkla gerçekleşiyor; ligin sıradan bir maçında benzer seçenek %29.",
+       "Form: Kaiserslautern son 5 maçta 2G 1B 2M (4-8 gol); Freiburg son 5 maçta 3G 1B 1M (8-6 gol).",
+       "Hücum/savunma (son 10+ maç): Kaiserslautern 1.0 atıyor, 1.1 yiyor; Freiburg 1.9 atıyor, 1.1 yiyor.",
        "Avrupa kupası: takımlar farklı liglerde olduğu için olasılığın yarısı modelden, yarısı Nesine'nin kendi olasılığından geliyor; bu maçta karar oranlardan tam bağımsız değil."
+      ]
+     }
+    ]
+   },
+   {
+    "odds": 3.02,
+    "p": 0.1828,
+    "legs": [
+     {
+      "time": "",
+      "home": "Dundee",
+      "away": "Celtic",
+      "league": "İskoçya Premiership",
+      "sel": "MS2 & 1,5 Üst",
+      "o": 1.29,
+      "p": 0.555,
+      "nid": 3348383,
+      "mk": "Maç Sonucu & 1,5 Alt/Üst",
+      "mtid": 342,
+      "line": 1.5,
+      "idx": 5,
+      "fam": "MS&AÜ",
+      "base": 0.233,
+      "edge": 0.322,
+      "why": [
+       "Model beklentisi: Dundee 1.08, Celtic 2.24 gol. Bu seçenek %55 olasılıkla gerçekleşiyor; ligin sıradan bir maçında benzer seçenek %23.",
+       "Form: Dundee son 5 maçta 1G 0B 4M (5-15 gol); Celtic son 5 maçta 2G 1B 2M (8-8 gol).",
+       "Gol temposu (son 10+ maç): Dundee maçlarında ortalama 3.6, Celtic maçlarında 3.1 gol; 2.5 üst oranı %90 / %50, iki takım da gol atma oranı %80 / %50.",
+       "Son ikili maçlar: Celtic 1-0 Dundee, Dundee 1-2 Celtic, Celtic 1-0 Dundee."
+      ]
+     },
+     {
+      "time": "",
+      "home": "Leverkusen",
+      "away": "RB Leipzig",
+      "league": "Almanya Bundesliga",
+      "sel": "3,5 Üst",
+      "o": 1.57,
+      "p": 0.572,
+      "nid": 3368283,
+      "mk": "Alt/Üst 3,5",
+      "mtid": 13,
+      "line": 3.5,
+      "idx": 1,
+      "fam": "AÜ",
+      "base": 0.403,
+      "edge": 0.169,
+      "why": [
+       "Model beklentisi: Leverkusen 2.26, RB Leipzig 1.77 gol. Bu seçenek %57 olasılıkla gerçekleşiyor; ligin sıradan bir maçında benzer seçenek %40.",
+       "Form: Leverkusen son 5 maçta 3G 0B 2M (10-9 gol); RB Leipzig son 5 maçta 4G 1B 0M (18-5 gol).",
+       "Gol temposu (son 10+ maç): Leverkusen maçlarında ortalama 3.9, RB Leipzig maçlarında 4.7 gol; 2.5 üst oranı %90 / %80, iki takım da gol atma oranı %60 / %50.",
+       "Son ikili maçlar: Leverkusen 2-0 RB Leipzig, Leverkusen 4-1 RB Leipzig, RB Leipzig 1-3 Leverkusen."
+      ]
+     },
+     {
+      "time": "",
+      "home": "FC Rapid Bucuresti",
+      "away": "UTA Arad",
+      "league": "Romanya Liga 1",
+      "sel": "MS 1",
+      "o": 1.49,
+      "p": 0.576,
+      "nid": 3348135,
+      "mk": "Maç Sonucu",
+      "mtid": 1,
+      "line": 0.0,
+      "idx": 0,
+      "fam": "MS",
+      "base": 0.429,
+      "edge": 0.147,
+      "why": [
+       "Model beklentisi: FC Rapid Bucuresti 1.77, UTA Arad 0.88 gol. Bu seçenek %58 olasılıkla gerçekleşiyor; ligin sıradan bir maçında benzer seçenek %43.",
+       "Form: FC Rapid Bucuresti son 5 maçta 3G 1B 1M (9-6 gol); UTA Arad son 5 maçta 2G 0B 3M (4-9 gol).",
+       "Hücum/savunma (son 10+ maç): FC Rapid Bucuresti 2.0 atıyor, 1.2 yiyor; UTA Arad 1.5 atıyor, 1.7 yiyor.",
+       "Son ikili maçlar: UTA Arad 0-0 FC Rapid Bucuresti, UTA Arad 1-2 FC Rapid Bucuresti, FC Rapid Bucuresti 2-0 UTA Arad."
       ]
      }
     ]
