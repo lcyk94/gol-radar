@@ -14916,6 +14916,81 @@
  "2026-12-02": {
   "list": [
    {
+    "odds": 3.02,
+    "p": 0.1901,
+    "legs": [
+     {
+      "time": "",
+      "home": "Dundee",
+      "away": "Celtic",
+      "league": "İskoçya Premiership",
+      "sel": "MS2 & 1,5 Üst",
+      "o": 1.29,
+      "p": 0.555,
+      "nid": 3348383,
+      "mk": "Maç Sonucu & 1,5 Alt/Üst",
+      "mtid": 342,
+      "line": 1.5,
+      "idx": 5,
+      "fam": "MS&AÜ",
+      "base": 0.233,
+      "edge": 0.322,
+      "why": [
+       "Model beklentisi: Dundee 1.08, Celtic 2.24 gol. Bu seçenek %55 olasılıkla gerçekleşiyor; ligin sıradan bir maçında benzer seçenek %23.",
+       "Form: Dundee son 5 maçta 1G 0B 4M (5-15 gol); Celtic son 5 maçta 2G 1B 2M (8-8 gol).",
+       "Gol temposu (son 10+ maç): Dundee maçlarında ortalama 3.6, Celtic maçlarında 3.1 gol; 2.5 üst oranı %90 / %50, iki takım da gol atma oranı %80 / %50.",
+       "Son ikili maçlar: Celtic 1-0 Dundee, Dundee 1-2 Celtic, Celtic 1-0 Dundee."
+      ]
+     },
+     {
+      "time": "",
+      "home": "FC Rapid Bucuresti",
+      "away": "UTA Arad",
+      "league": "Romanya Liga 1",
+      "sel": "MS 1",
+      "o": 1.49,
+      "p": 0.6,
+      "nid": 3348135,
+      "mk": "Maç Sonucu",
+      "mtid": 1,
+      "line": 0.0,
+      "idx": 0,
+      "fam": "MS",
+      "base": 0.43,
+      "edge": 0.17,
+      "why": [
+       "Model beklentisi: FC Rapid Bucuresti 1.84, UTA Arad 0.86 gol. Bu seçenek %60 olasılıkla gerçekleşiyor; ligin sıradan bir maçında benzer seçenek %43.",
+       "Form: FC Rapid Bucuresti son 5 maçta 3G 1B 1M (12-6 gol); UTA Arad son 5 maçta 1G 0B 4M (3-10 gol).",
+       "Hücum/savunma (son 10+ maç): FC Rapid Bucuresti 2.4 atıyor, 1.1 yiyor; UTA Arad 1.2 atıyor, 1.7 yiyor.",
+       "Son ikili maçlar: UTA Arad 0-0 FC Rapid Bucuresti, UTA Arad 1-2 FC Rapid Bucuresti, FC Rapid Bucuresti 2-0 UTA Arad."
+      ]
+     },
+     {
+      "time": "",
+      "home": "Leverkusen",
+      "away": "RB Leipzig",
+      "league": "Almanya Bundesliga",
+      "sel": "3,5 Üst",
+      "o": 1.57,
+      "p": 0.572,
+      "nid": 3368283,
+      "mk": "Alt/Üst 3,5",
+      "mtid": 13,
+      "line": 3.5,
+      "idx": 1,
+      "fam": "AÜ",
+      "base": 0.403,
+      "edge": 0.169,
+      "why": [
+       "Model beklentisi: Leverkusen 2.26, RB Leipzig 1.77 gol. Bu seçenek %57 olasılıkla gerçekleşiyor; ligin sıradan bir maçında benzer seçenek %40.",
+       "Form: Leverkusen son 5 maçta 3G 0B 2M (10-9 gol); RB Leipzig son 5 maçta 4G 1B 0M (18-5 gol).",
+       "Gol temposu (son 10+ maç): Leverkusen maçlarında ortalama 3.9, RB Leipzig maçlarında 4.7 gol; 2.5 üst oranı %90 / %80, iki takım da gol atma oranı %60 / %50.",
+       "Son ikili maçlar: Leverkusen 2-0 RB Leipzig, Leverkusen 4-1 RB Leipzig, RB Leipzig 1-3 Leverkusen."
+      ]
+     }
+    ]
+   },
+   {
     "odds": 3.0,
     "p": 0.2187,
     "legs": [
@@ -14925,7 +15000,7 @@
       "away": "Arsenal",
       "league": "İngiltere Premier Lig",
       "sel": "Ev hiçbir yarıyı kazanamaz",
-      "o": 1.45,
+      "o": 1.44,
       "p": 0.589,
       "nid": 3348335,
       "mk": "Ev Sahibi Herhangi Bir Yarıyı Kazanır",
@@ -14949,7 +15024,7 @@
       "away": "Asteras Tripolis",
       "league": "Yunanistan Super League",
       "sel": "KG Yok",
-      "o": 1.5,
+      "o": 1.51,
       "p": 0.597,
       "nid": 3348563,
       "mk": "Karşılıklı Gol",
@@ -14983,85 +15058,10 @@
       "base": 0.29,
       "edge": 0.333,
       "why": [
-       "Model beklentisi: Kaiserslautern 1.05, Freiburg 2.17 gol. Bu seçenek %62 olasılıkla gerçekleşiyor; ligin sıradan bir maçında benzer seçenek %29.",
+       "Model beklentisi: Kaiserslautern 1.05, Freiburg 2.16 gol. Bu seçenek %62 olasılıkla gerçekleşiyor; ligin sıradan bir maçında benzer seçenek %29.",
        "Form: Kaiserslautern son 5 maçta 2G 1B 2M (4-8 gol); Freiburg son 5 maçta 3G 1B 1M (8-6 gol).",
        "Hücum/savunma (son 10+ maç): Kaiserslautern 1.0 atıyor, 1.1 yiyor; Freiburg 1.9 atıyor, 1.1 yiyor.",
        "Avrupa kupası: takımlar farklı liglerde olduğu için olasılığın yarısı modelden, yarısı Nesine'nin kendi olasılığından geliyor; bu maçta karar oranlardan tam bağımsız değil."
-      ]
-     }
-    ]
-   },
-   {
-    "odds": 3.02,
-    "p": 0.1828,
-    "legs": [
-     {
-      "time": "",
-      "home": "Dundee",
-      "away": "Celtic",
-      "league": "İskoçya Premiership",
-      "sel": "MS2 & 1,5 Üst",
-      "o": 1.29,
-      "p": 0.555,
-      "nid": 3348383,
-      "mk": "Maç Sonucu & 1,5 Alt/Üst",
-      "mtid": 342,
-      "line": 1.5,
-      "idx": 5,
-      "fam": "MS&AÜ",
-      "base": 0.233,
-      "edge": 0.322,
-      "why": [
-       "Model beklentisi: Dundee 1.08, Celtic 2.24 gol. Bu seçenek %55 olasılıkla gerçekleşiyor; ligin sıradan bir maçında benzer seçenek %23.",
-       "Form: Dundee son 5 maçta 1G 0B 4M (5-15 gol); Celtic son 5 maçta 2G 1B 2M (8-8 gol).",
-       "Gol temposu (son 10+ maç): Dundee maçlarında ortalama 3.6, Celtic maçlarında 3.1 gol; 2.5 üst oranı %90 / %50, iki takım da gol atma oranı %80 / %50.",
-       "Son ikili maçlar: Celtic 1-0 Dundee, Dundee 1-2 Celtic, Celtic 1-0 Dundee."
-      ]
-     },
-     {
-      "time": "",
-      "home": "Leverkusen",
-      "away": "RB Leipzig",
-      "league": "Almanya Bundesliga",
-      "sel": "3,5 Üst",
-      "o": 1.57,
-      "p": 0.572,
-      "nid": 3368283,
-      "mk": "Alt/Üst 3,5",
-      "mtid": 13,
-      "line": 3.5,
-      "idx": 1,
-      "fam": "AÜ",
-      "base": 0.403,
-      "edge": 0.169,
-      "why": [
-       "Model beklentisi: Leverkusen 2.26, RB Leipzig 1.77 gol. Bu seçenek %57 olasılıkla gerçekleşiyor; ligin sıradan bir maçında benzer seçenek %40.",
-       "Form: Leverkusen son 5 maçta 3G 0B 2M (10-9 gol); RB Leipzig son 5 maçta 4G 1B 0M (18-5 gol).",
-       "Gol temposu (son 10+ maç): Leverkusen maçlarında ortalama 3.9, RB Leipzig maçlarında 4.7 gol; 2.5 üst oranı %90 / %80, iki takım da gol atma oranı %60 / %50.",
-       "Son ikili maçlar: Leverkusen 2-0 RB Leipzig, Leverkusen 4-1 RB Leipzig, RB Leipzig 1-3 Leverkusen."
-      ]
-     },
-     {
-      "time": "",
-      "home": "FC Rapid Bucuresti",
-      "away": "UTA Arad",
-      "league": "Romanya Liga 1",
-      "sel": "MS 1",
-      "o": 1.49,
-      "p": 0.576,
-      "nid": 3348135,
-      "mk": "Maç Sonucu",
-      "mtid": 1,
-      "line": 0.0,
-      "idx": 0,
-      "fam": "MS",
-      "base": 0.429,
-      "edge": 0.147,
-      "why": [
-       "Model beklentisi: FC Rapid Bucuresti 1.77, UTA Arad 0.88 gol. Bu seçenek %58 olasılıkla gerçekleşiyor; ligin sıradan bir maçında benzer seçenek %43.",
-       "Form: FC Rapid Bucuresti son 5 maçta 3G 1B 1M (9-6 gol); UTA Arad son 5 maçta 2G 0B 3M (4-9 gol).",
-       "Hücum/savunma (son 10+ maç): FC Rapid Bucuresti 2.0 atıyor, 1.2 yiyor; UTA Arad 1.5 atıyor, 1.7 yiyor.",
-       "Son ikili maçlar: UTA Arad 0-0 FC Rapid Bucuresti, UTA Arad 1-2 FC Rapid Bucuresti, FC Rapid Bucuresti 2-0 UTA Arad."
       ]
      }
     ]
