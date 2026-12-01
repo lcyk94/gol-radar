@@ -14916,7 +14916,7 @@
  "2026-12-02": {
   "list": [
    {
-    "odds": 3.02,
+    "odds": 3.12,
     "p": 0.1901,
     "legs": [
      {
@@ -14925,7 +14925,7 @@
       "away": "Celtic",
       "league": "İskoçya Premiership",
       "sel": "MS2 & 1,5 Üst",
-      "o": 1.29,
+      "o": 1.3,
       "p": 0.555,
       "nid": 3348383,
       "mk": "Maç Sonucu & 1,5 Alt/Üst",
@@ -14948,7 +14948,7 @@
       "away": "UTA Arad",
       "league": "Romanya Liga 1",
       "sel": "MS 1",
-      "o": 1.49,
+      "o": 1.53,
       "p": 0.6,
       "nid": 3348135,
       "mk": "Maç Sonucu",
@@ -14991,7 +14991,7 @@
     ]
    },
    {
-    "odds": 3.0,
+    "odds": 3.02,
     "p": 0.2187,
     "legs": [
      {
@@ -15000,7 +15000,7 @@
       "away": "Arsenal",
       "league": "İngiltere Premier Lig",
       "sel": "Ev hiçbir yarıyı kazanamaz",
-      "o": 1.44,
+      "o": 1.45,
       "p": 0.589,
       "nid": 3348335,
       "mk": "Ev Sahibi Herhangi Bir Yarıyı Kazanır",
